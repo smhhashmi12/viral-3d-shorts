@@ -22,7 +22,7 @@ These are **technical diagnostics, not creative approval**. A person still needs
 
 ## Rebuild in a fresh checkout
 
-Requires Node 22+, Python 3.11 with `venv`, `curl` and `tar`. Work **inside this folder only**. The pinned skill downloads from GitHub codeload over normal verified TLS; npm and pip install the pinned dependencies. Generated art, audio, dependencies and render intermediates are excluded from Git.
+Requires Node 22+, Python 3.11 with `venv`, and Git. Work **inside this folder only**. The pinned skill is sparsely checked out from GitHub over normal verified TLS, with only the needed B2/B1 and font assets; npm and pip install the pinned dependencies. Generated art, audio, dependencies and render intermediates are excluded from Git.
 
 ```sh
 cd pilot-03-fear-heart-race
@@ -50,4 +50,4 @@ FF=$(.venv/bin/python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg
 npm run web
 ```
 
-Recheck hashes and all technical and human reviews after changing any material; a rebuild on another platform is not promised to be byte-identical. `scripts/build-site-staged.mjs` can combine three routes from a disposable export of the repository, without building inside the earlier pilots' working folders. Deployment and Drive details are in `DELIVERY.md`.
+Recheck hashes and all technical and human reviews after changing any material; a rebuild on another platform is not promised to be byte-identical. The skill fingerprint includes absolute input paths, so moving a checkout changes the fingerprint even when file contents are unchanged. `scripts/build-site-staged.mjs` can combine three routes from a disposable export of the repository, without building inside the earlier pilots' working folders. Deployment and Drive details are in `DELIVERY.md`.
