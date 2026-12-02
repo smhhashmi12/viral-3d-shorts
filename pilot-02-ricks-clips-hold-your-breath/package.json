@@ -1,0 +1,48 @@
+{
+  "name": "pilot-02-ricks-clips-hold-your-breath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 40-second Rick's Clips-style 3D science Short: a 2D stickman hero in a painterly 3D room, built with Remotion, Three.js and the VUXXE Cartoon-3D-Short skill approach.",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.ts --host 0.0.0.0",
+    "dev:web": "vite --host 0.0.0.0",
+    "build:web": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "audio": "python3 scripts/build_audio.py",
+    "compositions": "node scripts/with-chromium.mjs compositions src/index.ts",
+    "still": "node scripts/with-chromium.mjs still src/index.ts HoldYourBreath out/poster.png --frame=0",
+    "render:frames": "node scripts/with-chromium.mjs render src/index.ts HoldYourBreath out/frames --frames=0,60,150,300,450,600,750,900,1050,1170 --image-format=png",
+    "render": "node scripts/with-chromium.mjs render src/index.ts HoldYourBreath out/pilot-02-hold-your-breath.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k --concurrency=1",
+    "render:draft": "node scripts/with-chromium.mjs render src/index.ts HoldYourBreath out/draft.mp4 --codec=h264 --crf=23 --scale=0.5 --concurrency=1",
+    "qa": "python3 scripts/qa.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "@fontsource-variable/space-grotesk": "^5.2.8",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/media": "4.0.548",
+    "@remotion/player": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "postprocessing": "^6.39.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.548",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.548",
+    "@sparticuz/chromium": "^158.0.0",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.183.1",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
