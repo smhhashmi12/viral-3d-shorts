@@ -1,28 +1,24 @@
 # Pilot 03 — Why fear makes your heart race?
 
-One original English short for **What Happens Inside You?**: 35.93 seconds, native 1080×1920, 30 fps, H.264/AAC. The blue-bellied Pilot 02 hero is redrawn for Stickman Video Director's **Code Engine B2, Colorful Hand-Drawn** style. The ten narration clips use the same previously selected Voice Sample 1 (`voice-01`). No paid video model, stock footage or downloaded character model was used.
+One English short for **What Happens Inside You?**, revised after the user's review: **36.2 seconds**, 1080×1920, 30 fps, H.264/AAC. The existing blue-bellied Pilot 02 hero, story, B2 hand-drawn shots, Voice Sample 1 (`voice-01`), music and effects remain the same. No stock footage, paid video model or new narration was used.
 
-## Deliverables
+## Revised delivery
 
-- `media/fear-heart-race.mp4` — the encoded master; SHA-256 `08cf06980452329c826d081fec4b597e573821403401e0b008ac86e7c51887b7`.
-- `captions/fear-heart-race.srt` and `.vtt` — the estimated phrase cues. Captions are also burned into the video. The exact teaser is separately drawn on the final scene, through the last frame.
-- `SCRIPT.md`, `DIRECTION.md`, `CREDITS.md`, `PUBLISHING.md` — narration, visual plan, provenance and publishing kit.
-- `assets/voice-raw/` — the original-rate source narration clips. Art, music and effects are produced by code.
-- `project.json` and `audio/timeline.json` — native portrait shot manifest and estimated speech alignment.
-- `qa/report.json`, `qa/caption-widths.json`, `qa/technical-validation.json` — automated technical results for the encoded master. `qa/last-frame.jpg` and `qa/encoded-contact-sheet.jpg` are sampled **encoded** stills; the contact sheet's unused black tiles are not video frames. `qa/completeness-pending.json` is an unchecked skill template, not an acceptance record; regenerate it if working in a different path.
-- `web/` — static preview source; `scripts/build-web.mjs` copies the checked master, caption file and poster into `web/dist/`.
+- `media/fear-heart-race.mp4` — revised encoded master; SHA-256 `d1d4a31eadd18ec3e8ab5e652878d271db60ec76fff4970cbb1713360d21a91c`.
+- `captions/sentence-cards.json` — 14 timed, complete-sentence cards; `captions/fear-heart-race.srt` and `.vtt` contain the same full sentences. Long sentences wrap within a single card, not across separate cards.
+- `qa/last-frame.jpg` — last frame extracted from the actual revised MP4; `qa/caption-contact.jpg` — one encoded sample of each caption; `qa/card-samples.json` — start/middle/end comparisons against all 14 cards.
+- `qa/report.json` and `qa/caption-widths.json` — encoded-file, audio and safe-rectangle measurements. `qa/completeness-pending.json` remains `not_checked`.
+- `SCRIPT.md`, `DIRECTION.md`, `CREDITS.md`, `PUBLISHING.md` — original script, visual direction, provenance and publishing notes. Drive and Vercel links are in `DELIVERY.md`.
 
-The complete hook is visible from the first frame. The narration starts immediately after a short audio lead and continues through approximately 3.74 seconds; it has **not** been accelerated to fit the whole spoken sentence into two seconds. The exact end question is visible from approximately 29.4 seconds to the final frame.
+The revision edits the existing encoded film, not the story. It removes the old caption strip, adds a consistently styled opaque ivory card with a dark border, and raises every card above the lower 25% of the frame while reserving the right-side UI rail. It holds an existing teaser frame to 36.2 seconds, including at the 0:36 mark. The original AAC packets are copied without remixing. The final audio stream ends at 35.933 seconds, after its original fade, and the image holds for the remaining 0.267 seconds.
 
-## Technical evidence and open checks
+The last encoded frame was inspected: it shows the hero in bed, moon, and complete teaser. The file fully decodes with 1,086 frames; no black events were detected. The 42 start/middle/end card samples match the encoded pixels, and all card bounds pass the conservative safe rectangle. Timings remain estimates and platform UI varies.
 
-The actual MP4 was fully decoded. It has 1,078 frames, no detected black segment or silence longer than one second, and the encoded mix measures −16.3 LUFS / −1.4 dBTP. Its mix correlates 0.9997 with the intended master, and each of the ten source narration clips correlates at least 0.976 with its encoded window. All 24 one-line phrases fit the measured portrait caption width. The actual last frame was inspected and shows the requested teaser. Freeze-detection candidates are listed in `qa/report.json`; some coincide with captions or deliberate stillness, but require motion review rather than being automatically dismissed.
+Audio analysis measured **−16.3 LUFS / −1.4 dBTP**. All ten narration clips, the music bed and book/heartbeat effects were detected, and the encoded AAC packet hash exactly matches the original. The bed measures much quieter than the narration; signal measurements do **not** establish perceived balance or intelligibility. Please listen on a phone/headphones, check caption sync and review the destination app's overlays before posting. No human listening or final-platform acceptance is claimed.
 
-These are **technical diagnostics, not creative approval**. A person still needs to listen to the final encoded audio on phone speakers/headphones, confirm speech intelligibility and mix, check caption timing, watch all action at normal speed, compare the B2 reference effects independently, review platform overlays and approve the final edit. The skill validation reports `technical_only`, `visual_acceptance: not_reviewed`, `delivery_ready: false`. The user explicitly waived a separate opening-approval preview; no approval was invented.
+## Reproduce this targeted edit
 
-## Rebuild in a fresh checkout
-
-Requires Node 22+, Python 3.11 with `venv`, and Git. Work **inside this folder only**. The pinned skill is sparsely checked out from GitHub over normal verified TLS, with only the needed B2/B1 and font assets; npm and pip install the pinned dependencies. Generated art, audio, dependencies and render intermediates are excluded from Git.
+Requires Node 22+, Python 3.11 with `venv`, Git, and the pinned skill setup. This workflow reads the original master from the repository history and never edits Pilot 01 or Pilot 02. `project.json` and `audio/timeline.json` describe the **original** 35.93-second B2 render and its old phrase breaks; they are retained as the source for this edit, not as the revised caption plan. Running the original `npm run render` directly would recreate the old caption layout.
 
 ```sh
 cd pilot-03-fear-heart-race
@@ -31,23 +27,17 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 npm run setup:skill
 npm run art
-npm run audio
-npm run plan
-npm run validate
+mkdir -p output/revision
+git show f67a4e539c5b56030c2ad11fcf530fb86a5a84db:pilot-03-fear-heart-race/media/fear-heart-race.mp4 > output/revision/original.mp4
+npm run fix:cards -- output/revision/original.mp4 output/revision/revised.mp4
+cp output/revision/revised.mp4 media/fear-heart-race.mp4
+cp output/revision/captions.srt captions/fear-heart-race.srt
+cp output/revision/captions.vtt captions/fear-heart-race.vtt
+cp output/revision/caption-layout.json qa/caption-widths.json
 npm run check:captions
-npm run render -- --replace
-npm run qa
-```
-
-To update the delivery copies after any intentional rerender:
-
-```sh
-cp output/film.mp4 media/fear-heart-race.mp4
-cp output/film.srt captions/fear-heart-race.srt
-cp output/film.vtt captions/fear-heart-race.vtt
-FF=$(.venv/bin/python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')
-"$FF" -v error -y -ss 1.6 -i media/fear-heart-race.mp4 -frames:v 1 -vf 'scale=540:960' -q:v 3 web/poster.jpg
+npm run qa:cards
+OPENBLAS_NUM_THREADS=1 npm run qa
 npm run web
 ```
 
-Recheck hashes and all technical and human reviews after changing any material; a rebuild on another platform is not promised to be byte-identical. The skill fingerprint includes absolute input paths, so moving a checkout changes the fingerprint even when file contents are unchanged. `scripts/build-site-staged.mjs` can combine three routes from a disposable export of the repository, without building inside the earlier pilots' working folders. Deployment and Drive details are in `DELIVERY.md`.
+The edit checks the clean old-caption strip against all 1,078 original artwork frames before applying it. It holds the last half-second of the existing teaser, rather than synthesizing a new ending. Video is re-encoded because burned-in captions changed; the original AAC is stream-copied. The legacy `qa/technical-validation.json` describes the original B2 render, not independent acceptance of the revised MP4. `scripts/build-site-staged.mjs` builds the three preview routes from a disposable repository export without building in the earlier pilot working folders.

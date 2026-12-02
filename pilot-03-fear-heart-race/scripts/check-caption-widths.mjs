@@ -1,35 +1,27 @@
-// Measure the actual B2 portrait font and layout against the caption safe area.
-// This supplements the skill's paint checks; it is not a phone-screen review.
+// Independently remeasure the revised sentence cards at the delivered 1080px
+// canvas scale. The generator stores line breaks inside ONE card per sentence.
 import fs from 'node:fs';
 import path from 'node:path';
 import {createCanvas, GlobalFonts} from '@napi-rs/canvas';
 import {root, load} from './runtime.mjs';
 
-const {loadProject, fontPaths} = await load('autopilot-core.mjs');
-const {bStyleCaptionLayout, planBStylePortrait} = await load('b-style-portrait.mjs');
-const project = loadProject(path.join(root, 'project.json'));
-const caption = bStyleCaptionLayout(project);
-const {safe_area: safe} = planBStylePortrait(project);
-if (!GlobalFonts.registerFromPath(fontPaths(project).caption, 'B1Caption')) throw Error('Caption font registration failed.');
-const ctx = createCanvas(1280, 1280).getContext('2d');
-ctx.font = `500 ${caption.font_size}px B1Caption`;
-ctx.textAlign = 'center';
-ctx.textBaseline = 'middle';
-const cues = project.captions.map(({text, start, end}) => {
-  const m = ctx.measureText(text);
-  const bounds = {left: caption.x - m.actualBoundingBoxLeft, right: caption.x + m.actualBoundingBoxRight,
-    top: caption.y - m.actualBoundingBoxAscent, bottom: caption.y + m.actualBoundingBoxDescent};
-  const fits = !/[\r\n]/.test(text) && m.width <= caption.max_width &&
-    bounds.left >= safe.x && bounds.right <= safe.x + safe.w &&
-    bounds.top >= safe.y && bounds.bottom <= safe.y + safe.h;
-  return {text, start, end, width: Number(m.width.toFixed(2)), bounds, fits};
-});
-const report = {font: 'Noto Sans 500', design_font_size: caption.font_size,
-  max_text_width: caption.max_width, safe_area: safe, cues,
-  scope: 'Measured single-line font/layout bounds only; caption timing and phone readability require human review.'};
-const file = path.join(root, 'qa/caption-widths.json');
-fs.mkdirSync(path.dirname(file), {recursive:true});
-fs.writeFileSync(file, JSON.stringify(report, null, 2) + '\n');
-const longest = [...cues].sort((a,b) => b.width-a.width)[0];
-console.log(JSON.stringify({count:cues.length, failed:cues.filter(c => !c.fits), longest, max_text_width:caption.max_width}, null, 2));
-if (cues.some(c => !c.fits)) process.exitCode = 1;
+const {fontPaths} = await load('autopilot-core.mjs');
+const project = {...JSON.parse(fs.readFileSync(path.join(root,'project.json'),'utf8')),base:root};
+const cards = JSON.parse(fs.readFileSync(path.join(root,'captions/sentence-cards.json'),'utf8'));
+const report = JSON.parse(fs.readFileSync(path.join(root,'qa/caption-widths.json'),'utf8'));
+const {style,safe_rectangle_px:safe} = report;
+if (!GlobalFonts.registerFromPath(fontPaths(project).caption, 'RevisionNotoSans')) throw Error('Caption font registration failed.');
+const ctx=createCanvas(1080,240).getContext('2d');
+ctx.font=`${style.weight} ${style.font_size_px}px RevisionNotoSans`;
+const failed=[];
+if (report.cues.length !== cards.cues.length) throw Error('Caption layout/cue count differs.');
+for (const [i, cue] of cards.cues.entries()) {
+  const c=report.cues[i], box=c.box, margin=style.border_width_px/2+1;
+  const widths=c.lines.map(line=>ctx.measureText(line).width);
+  const sameText=c.text===cue.text && c.lines.join(' ')===cue.text && c.start===cue.start && c.end===cue.end;
+  const withinBox=Math.max(...widths)+2*style.horizontal_padding_px<=box.width+.51 && widths.every((w,j)=>Math.abs(w-c.line_widths_px[j])<.15);
+  const safeBounds=box.left-margin>=safe.left && box.right+margin<=safe.right && box.top-margin>=safe.top && box.bottom+margin<=safe.bottom;
+  if(!sameText || !withinBox || !safeBounds || !c.fits)failed.push({cue:i+1,sameText,withinBox,safeBounds});
+}
+console.log(JSON.stringify({count:cards.cues.length,failed,safe_rectangle_px:safe,style},null,2));
+if(failed.length)process.exitCode=1;

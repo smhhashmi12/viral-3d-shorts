@@ -11,7 +11,9 @@
     "plan": "node scripts/create-project.mjs",
     "validate": "node scripts/validate.mjs",
     "render": "node scripts/render-full.mjs",
+    "fix:cards": "node scripts/fix-sentence-cards.mjs",
     "qa": ".venv/bin/python scripts/qa.py",
+    "qa:cards": "node scripts/qa-sentence-cards.mjs",
     "check:captions": "node scripts/check-caption-widths.mjs",
     "web": "node scripts/build-web.mjs"
   },

@@ -1,27 +1,25 @@
-# Pilot 03 delivery and verification
+# Pilot 03 revision — delivery and checks
 
-## Master
+## Revised master
 
-- **Drive:** https://drive.google.com/file/d/10bmQJqHfWP228XZMbs2QH0qavvywf-1v/view?usp=drivesdk
-- **Existing Drive folder:** https://drive.google.com/drive/folders/1VIsB--wuzhco9dsb0L8SJak4GlHhi2D5
-- **Branch source:** https://github.com/smhhashmi12/viral-3d-shorts/tree/arena/22e2bff8-viral-3d-shorts/pilot-03-fear-heart-race
-- **Live Vercel player:** https://viral-3d-shorts.vercel.app/pilot-03/
-- **Caption download:** https://viral-3d-shorts.vercel.app/pilot-03/captions.srt
+- **New Drive link:** https://drive.google.com/file/d/1YGOeBmdZMVRkBIVjo_QmN2WdkUr1bjqN/view?usp=drivesdk
+- **Drive folder:** https://drive.google.com/drive/folders/1VIsB--wuzhco9dsb0L8SJak4GlHhi2D5
+- **Source branch:** https://github.com/smhhashmi12/viral-3d-shorts/tree/arena/22e2bff8-viral-3d-shorts/pilot-03-fear-heart-race
+- **Vercel player:** https://viral-3d-shorts.vercel.app/pilot-03/ — revised deployment pending at this commit.
+- **Caption file:** https://viral-3d-shorts.vercel.app/pilot-03/captions.srt — revised deployment pending at this commit.
 
-The uploaded MP4 is 1,983,409 bytes; SHA-256 `08cf06980452329c826d081fec4b597e573821403401e0b008ac86e7c51887b7`, MD5 `e412233df0890c7df60375a78cb070ff`. Drive reported the same checksums, 1080×1920 and 35,933 ms, and confirmed anyone-with-the-link reader access (not publicly discoverable). Drive's own processing/playback was not independently auditioned.
+The revised MP4 is 2,213,560 bytes; SHA-256 `d1d4a31eadd18ec3e8ab5e652878d271db60ec76fff4970cbb1713360d21a91c`, MD5 `e9df88c5bbff87b90572243916eee64a`. Drive reported matching checksums, 1080×1920, 36,199 ms and anyone-with-the-link reader access. The previous Pilot 03 file was moved to Drive trash only after the replacement was verified; Pilot 01 and Pilot 02 remained untrashed in the same folder. Drive playback of the new upload was not independently auditioned.
 
-## Local checks
+## Targeted fixes and encoded verification
 
-The exact encoded file fully decodes as 1,078 frames at 30 fps, 1080×1920 H.264 with 48 kHz stereo AAC. Signal analysis measured −16.3 LUFS / −1.4 dBTP, found no black segment or silence exceeding one second, and matched the mix to its intended WAV at correlation 0.9997. Each of the ten original narration sources was independently correlated with its encoded interval (minimum 0.976). These checks establish signal presence, not perceived clarity. The actual encoded last frame shows the complete teaser. All 24 captions fit measured single-line portrait bounds, but PocketSphinx timing remains estimated. Freeze-detection candidates remain listed for human motion review.
+- **Ending:** 36.2 seconds, 1,086 frames at 30 fps. The existing teaser frame is held from approximately 35.47 seconds through the final frame; at 36.0 seconds it is still visible. `qa/last-frame.jpg` is extracted from the actual MP4 and shows the hero in bed, moon and exact teaser, not black. Automated black detection found no black frames.
+- **Captions:** 14 complete-sentence cards with the original wording. Long sentences wrap on two lines inside the same card. The new opaque ivory/dark-text, bordered style is consistent, and measured card bounds are inside a conservative 1080×1920 rectangle with at least 25% of the frame clear at the bottom and approximately 14% at the right. `qa/caption-contact.jpg` shows all cards from encoded frames; `qa/card-samples.json` checks each at its start, midpoint and end.
+- **Audio:** the original AAC packets are bit-identical to the previous MP4; no remix or new voice was made. The revised file measures −16.3 LUFS and −1.4 dBTP. All ten source narration clips correlate with their encoded windows (minimum 0.9767); the quiet music bed and book and heartbeat effects were also detected. The original audio ends at 35.933 seconds after its fade; the final 0.267-second picture hold has no additional audio. Automated signal checks do not establish perceived intelligibility or subjective balance, and the music bed is comparatively quiet.
 
-A local static preview was loaded with headless Chromium at 1440×900 and 390×844: no horizontal overflow or page errors; the native video advanced with 1080×1920 metadata and a nonzero Web Audio analyser signal. A locally staged combined build also loaded all three routes and served both earlier audio files and the exact Pilot 03 MP4. These tests are not human listening.
+The revised MP4 was fully decoded, and sampled picture areas outside the edited caption strip match the original to SSIM 0.9997 or higher. The exact subtitle timings remain estimates. The original `project.json`, `audio/timeline.json` and `qa/technical-validation.json` describe the pre-revision B2 source; see `README.md` for the targeted edit and current QA.
 
-## Vercel deployment
+## Vercel and remaining review
 
-A direct-source build of commit `e48eaf943d792f27a8f5809f9f110ac3098e6901` used `scripts/build-site-staged.mjs` to build the two unchanged earlier pilots and package the checked Pilot 03 MP4. Preview deployment `dpl_337iLiYaRrNFyBttkxx55wDjV2YB` is READY but its generated URL is protected by Vercel SSO. The same build was promoted as production deployment `dpl_3BDAN9qinTQMnJCw4TcZ9Ms7Dmyp` so the existing public alias can serve `/pilot-03/`. Its build log reported the master SHA-256 above. Public HTML at `/`, `/pilot-02/` and `/pilot-03/`, and the Pilot 03 SRT, were fetched successfully. The remote MP4 could not be independently downloaded through the page-fetch tool, and remote audio playback was not auditioned.
+The public player previously used production deployment `dpl_3BDAN9qinTQMnJCw4TcZ9Ms7Dmyp`, which served the old MP4 at `/pilot-03/` and preserved `/` and `/pilot-02/`. A new combined deployment is needed for this revision. The Vercel project is not automatically Git-linked; its saved settings build Pilot 01 only. A future ordinary production deployment from those saved settings would omit the two subroutes. Build all three from a disposable exported repository using `scripts/build-site-staged.mjs` when updating the existing public alias.
 
-The existing project is not automatically Git-linked. Its saved settings were restored to the prior Pilot 01 root, `npm ci`, `npm run build:web` and `dist`; a future ordinary production deployment using those saved settings would omit both `/pilot-02/` and `/pilot-03/`. To preserve them, explicitly rebuild all three from a disposable exported source tree using the staged builder. No earlier source folder was edited.
-
-## Acceptance still required
-
-Listen to the final MP4, review caption synchronization, watch the motion and compare the B2 reference at original speed, then check the destination platform's phone-safe areas and approve the result. The skill's bounded diagnostics were technical-only, not a visual or user-acceptance pass. The user waived the separate opening-approval preview, not these review facts.
+Please listen to the revised MP4, confirm the quiet music/SFX balance and caption synchronization on a phone, and check the last frame and safe areas in the destination apps. Automated checks are not a human listening or in-platform acceptance pass.
