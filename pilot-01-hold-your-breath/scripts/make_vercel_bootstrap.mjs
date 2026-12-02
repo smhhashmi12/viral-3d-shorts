@@ -14,7 +14,6 @@ const add = (path) => {
 for (const path of [
   'index.html',
   'package.json',
-  'package-lock.json',
   'tsconfig.json',
   'vercel.json',
   'vite.config.ts',
@@ -41,13 +40,14 @@ for (const [path, data] of Object.entries(files)) {
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, data);
 }
-const audio = 'public/audio/mix.wav';
-const url = 'https://raw.githubusercontent.com/smhhashmi12/viral-3d-shorts/${ref}/pilot-01-hold-your-breath/public/audio/mix.wav';
-const response = await fetch(url);
-if (!response.ok) throw new Error('Could not fetch committed pilot audio: ' + response.status);
-mkdirSync(dirname(audio), { recursive: true });
-writeFileSync(audio, Buffer.from(await response.arrayBuffer()));
-console.log('Restored pilot web sources and pinned audio from ${ref}.');
+const base = 'https://raw.githubusercontent.com/smhhashmi12/viral-3d-shorts/${ref}/pilot-01-hold-your-breath/';
+for (const path of ['package-lock.json', 'public/audio/mix.wav']) {
+  const response = await fetch(base + path);
+  if (!response.ok) throw new Error('Could not fetch committed pilot file ' + path + ': ' + response.status);
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, Buffer.from(await response.arrayBuffer()));
+}
+console.log('Restored pilot web sources, lockfile, and audio from ${ref}.');
 `;
 mkdirSync(join(root, 'out'), { recursive: true });
 const output = join(root, 'out/vercel-bootstrap.mjs');
