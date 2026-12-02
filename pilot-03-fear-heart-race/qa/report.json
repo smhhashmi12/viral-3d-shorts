@@ -1,0 +1,122 @@
+{
+  "file": "film.mp4",
+  "bytes": 1983409,
+  "sha256": "08cf06980452329c826d081fec4b597e573821403401e0b008ac86e7c51887b7",
+  "md5": "e412233df0890c7df60375a78cb070ff",
+  "duration_seconds": 35.933984,
+  "video": {
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "frames": 1078
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.3,
+    "true_peak_dbfs": -1.4,
+    "mix_correlation": 0.9997,
+    "mix_offset_samples_at_8khz": 0,
+    "narration_window_rms_dbfs": {
+      "1": -17.9,
+      "2": -18.2,
+      "3": -17.5,
+      "4": -18.4,
+      "5": -19.9,
+      "6": -17.2,
+      "7": -16.8,
+      "8": -18.1,
+      "9": -17.4,
+      "10": -17.3
+    },
+    "narration_source_correlations": {
+      "1": {
+        "source": "01-hook.mp3",
+        "correlation": 0.987,
+        "offset_samples_at_8khz": 0
+      },
+      "2": {
+        "source": "02-crash.mp3",
+        "correlation": 0.9979,
+        "offset_samples_at_8khz": 0
+      },
+      "3": {
+        "source": "03-amygdala.mp3",
+        "correlation": 0.9974,
+        "offset_samples_at_8khz": 0
+      },
+      "4": {
+        "source": "04-adrenaline.mp3",
+        "correlation": 0.9973,
+        "offset_samples_at_8khz": 0
+      },
+      "5": {
+        "source": "05-heart.mp3",
+        "correlation": 0.9767,
+        "offset_samples_at_8khz": 0
+      },
+      "6": {
+        "source": "06-blood.mp3",
+        "correlation": 0.993,
+        "offset_samples_at_8khz": 0
+      },
+      "7": {
+        "source": "07-breath.mp3",
+        "correlation": 0.9982,
+        "offset_samples_at_8khz": 0
+      },
+      "8": {
+        "source": "08-book.mp3",
+        "correlation": 0.9957,
+        "offset_samples_at_8khz": 0
+      },
+      "9": {
+        "source": "09-relief.mp3",
+        "correlation": 0.9977,
+        "offset_samples_at_8khz": 0
+      },
+      "10": {
+        "source": "10-next.mp3",
+        "correlation": 0.9973,
+        "offset_samples_at_8khz": 0
+      }
+    }
+  },
+  "black_events": [],
+  "detected_freeze_starts_for_manual_review": [
+    7.833333,
+    9.233333,
+    10.5,
+    16.6,
+    18.233333,
+    19.833333,
+    22.566667,
+    25.2,
+    26.766667,
+    30.466667,
+    31.7,
+    33.1
+  ],
+  "long_silence_starts": [],
+  "checks": {
+    "full_decode": true,
+    "native_1080_by_1920": true,
+    "30_fps": true,
+    "frame_count_matches_timeline": true,
+    "duration_30_to_45_seconds": true,
+    "h264_and_aac": true,
+    "stereo_48khz": true,
+    "integrated_loudness_near_minus_16_lufs": true,
+    "true_peak_below_zero": true,
+    "no_detected_black_frames": true,
+    "no_silence_longer_than_one_second": true,
+    "encoded_mix_correlates_with_master": true,
+    "all_ten_narration_windows_have_signal": true,
+    "all_ten_narration_sources_present_in_encoded_audio": true,
+    "captions_cover_script_in_order": true,
+    "exact_teaser_is_on_final_shot": true
+  },
+  "scope": "Automated measurements and sampled encoded frames only; no human listening, independent reference comparison, caption-sync judgment or in-platform phone review is implied."
+}

@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath, pathToFileURL} from 'node:url';
+import {spawnSync} from 'node:child_process';
+import {createRequire} from 'node:module';
+export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const require = createRequire(import.meta.url);
+const localSkill = path.join(root, '.cache/stickman-video-director/skills/directing-stickman-videos');
+const temporarySkill = '/tmp/stickman-video-director/skills/directing-stickman-videos';
+export const skill = process.env.SKILL_DIR || (fs.existsSync(localSkill) ? localSkill : temporarySkill);
+if (!fs.existsSync(path.join(skill, 'scripts/autopilot-core.mjs'))) throw Error('Run npm run setup:skill or set SKILL_DIR to the pinned skill.');
+const python = path.join(root, '.venv/bin/python');
+const ff = spawnSync(python, ['-c', 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())'], {encoding:'utf8'});
+if (ff.status !== 0) throw Error('Create .venv and install requirements.txt before running the renderer.');
+process.env.FFMPEG ||= ff.stdout.trim();
+process.env.FFPROBE ||= require('ffprobe-static').path;
+export const load = async name => import(pathToFileURL(path.join(skill,'scripts',name)).href);

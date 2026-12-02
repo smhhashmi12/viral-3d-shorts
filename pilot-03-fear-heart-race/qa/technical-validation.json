@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "status": "technical_only",
+  "visual_acceptance": "not_reviewed",
+  "delivery_ready": false,
+  "fingerprint": "c32e18d8e1010fc15b8cd6de2026f24f0db06379d8653346dc2adac0df518a26",
+  "duration": 35.933333,
+  "checked_seconds": 35.933333,
+  "shots": 10,
+  "portrait": "bounded_diagnostic_pass",
+  "scope": "Bounded authored-key/visibility and 0.25s paint sampling, not every encoded frame. Occlusion intervals join consecutive occluded eligible samples; their start/end are sample times, not verified continuous or exact occlusion boundaries. Actual isolated ink fit and at least one nonzero full-composition contribution per eligible member do not prove readable partial occlusion, causal contact, natural acting or aesthetic/sample equivalence. Review the complete final video at its intended phone size and actual sound."
+}

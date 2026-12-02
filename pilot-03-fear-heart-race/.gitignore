@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+.cache/
+output/
+out/
+art/generated/
+audio/generated/
+web/dist/

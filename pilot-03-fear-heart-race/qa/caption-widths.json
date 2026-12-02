@@ -1,0 +1,326 @@
+{
+  "font": "Noto Sans 500",
+  "design_font_size": 72,
+  "max_text_width": 1001.5999999999999,
+  "safe_area": {
+    "x": 76.8,
+    "y": 182.04444444444445,
+    "w": 1049.6,
+    "h": 1683.9111111111113
+  },
+  "cues": [
+    {
+      "text": "Scared?",
+      "start": 0.12,
+      "end": 1.02,
+      "width": 258.91,
+      "bounds": {
+        "left": 475.1449981689452,
+        "right": 729.8090759277343,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "Your heart is already racing",
+      "start": 1.31,
+      "end": 2.95,
+      "width": 923.98,
+      "bounds": {
+        "left": 139.6100097656249,
+        "right": 1058.3064208984374,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "— here's why.",
+      "start": 2.95,
+      "end": 3.82,
+      "width": 465.48,
+      "bounds": {
+        "left": 370.85999450683585,
+        "right": 830.0441986083983,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "A sudden crash.",
+      "start": 4.04,
+      "end": 5.22,
+      "width": 537.62,
+      "bounds": {
+        "left": 332.79000244140616,
+        "right": 866.1181884765624,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "He freezes.",
+      "start": 5.52,
+      "end": 6.48,
+      "width": 374.47,
+      "bounds": {
+        "left": 420.36499938964835,
+        "right": 784.5411163330077,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "His brain's amygdala",
+      "start": 6.71,
+      "end": 7.82,
+      "width": 700.06,
+      "bounds": {
+        "left": 257.57000122070303,
+        "right": 946.2341857910155,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "sounds the alarm.",
+      "start": 7.82,
+      "end": 9.23,
+      "width": 610.06,
+      "bounds": {
+        "left": 299.57000122070303,
+        "right": 902.3301940917968,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "That signal helps trigger",
+      "start": 9.23,
+      "end": 10.49,
+      "width": 823.54,
+      "bounds": {
+        "left": 189.83001098632803,
+        "right": 1012.6302429199218,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "the release of adrenaline.",
+      "start": 10.49,
+      "end": 11.88,
+      "width": 859.18,
+      "bounds": {
+        "left": 173.01000366210928,
+        "right": 1026.890313720703,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "Now his heart beats",
+      "start": 11.98,
+      "end": 12.97,
+      "width": 674.14,
+      "bounds": {
+        "left": 270.52999267578116,
+        "right": 936.1782470703124,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "faster and harder.",
+      "start": 12.97,
+      "end": 14.5,
+      "width": 598.18,
+      "bounds": {
+        "left": 303.5100036621093,
+        "right": 896.3902526855468,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "More blood is sent",
+      "start": 14.59,
+      "end": 15.5,
+      "width": 626.83,
+      "bounds": {
+        "left": 294.18499145507803,
+        "right": 914.0252624511718,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "toward his muscles,",
+      "start": 15.5,
+      "end": 16.58,
+      "width": 666.5,
+      "bounds": {
+        "left": 269.3499999999999,
+        "right": 929.5582519531249,
+        "top": 1768.9235578748917,
+        "bottom": 1832.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "ready for action.",
+      "start": 16.94,
+      "end": 17.97,
+      "width": 552.67,
+      "bounds": {
+        "left": 331.2650085449218,
+        "right": 873.6411071777343,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "His breathing quickens.",
+      "start": 18.22,
+      "end": 19.51,
+      "width": 794.52,
+      "bounds": {
+        "left": 210.3399902343749,
+        "right": 994.5642333984374,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "His hands might shake, too.",
+      "start": 19.83,
+      "end": 21.72,
+      "width": 940.25,
+      "bounds": {
+        "left": 137.4749999999999,
+        "right": 1067.4273315429687,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "But wait —",
+      "start": 22.02,
+      "end": 22.55,
+      "width": 368.28,
+      "bounds": {
+        "left": 423.46000061035147,
+        "right": 783.7400909423827,
+        "top": 1770.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "it's only a book falling.",
+      "start": 22.55,
+      "end": 23.99,
+      "width": 751.97,
+      "bounds": {
+        "left": 230.6150146484374,
+        "right": 973.2871337890624,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "He's safe.",
+      "start": 24.09,
+      "end": 24.93,
+      "width": 320.04,
+      "bounds": {
+        "left": 447.57999572753897,
+        "right": 757.3240753173827,
+        "top": 1768.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "The alarm eases,",
+      "start": 25.17,
+      "end": 26.45,
+      "width": 568.87,
+      "bounds": {
+        "left": 317.16500244140616,
+        "right": 880.7411743164062,
+        "top": 1768.9235578748917,
+        "bottom": 1832.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "and his heart gradually slows",
+      "start": 26.74,
+      "end": 28.91,
+      "width": 985.1,
+      "bounds": {
+        "left": 112.05001220703116,
+        "right": 1091.66640625,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "Next:",
+      "start": 29.4,
+      "end": 30.14,
+      "width": 177.26,
+      "bounds": {
+        "left": 518.9700027465819,
+        "right": 685.9380508422851,
+        "top": 1772.9235578748917,
+        "bottom": 1824.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "What happens inside you",
+      "start": 30.46,
+      "end": 31.7,
+      "width": 852.84,
+      "bounds": {
+        "left": 175.17998657226553,
+        "right": 1022.524346923828,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    },
+    {
+      "text": "when you don't sleep?",
+      "start": 31.7,
+      "end": 33.1,
+      "width": 750.74,
+      "bounds": {
+        "left": 226.2300048828124,
+        "right": 975.7262817382812,
+        "top": 1768.9235578748917,
+        "bottom": 1840.9235578748917
+      },
+      "fits": true
+    }
+  ],
+  "scope": "Measured single-line font/layout bounds only; caption timing and phone readability require human review."
+}

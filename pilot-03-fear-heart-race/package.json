@@ -1,0 +1,22 @@
+{
+  "name": "what-happens-inside-you-pilot-03",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Original 9:16 B2 hand-drawn fear/heart short",
+  "scripts": {
+    "setup:skill": "bash scripts/setup-skill.sh",
+    "art": "node scripts/draw-art.mjs",
+    "audio": ".venv/bin/python scripts/build-audio.py",
+    "plan": "node scripts/create-project.mjs",
+    "validate": "node scripts/validate.mjs",
+    "render": "node scripts/render-full.mjs",
+    "qa": ".venv/bin/python scripts/qa.py",
+    "check:captions": "node scripts/check-caption-widths.mjs",
+    "web": "node scripts/build-web.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "ffprobe-static": "3.1.0"
+  }
+}
