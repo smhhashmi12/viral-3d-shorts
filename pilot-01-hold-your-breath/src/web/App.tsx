@@ -181,7 +181,7 @@ export const App = () => {
 
       <footer>
         <span>ORIGINAL PILOT · SCIENCE / HOW-IT-WORKS</span>
-        <a href={`${REPO_URL}/tree/main/pilot-01-hold-your-breath`} target="_blank" rel="noreferrer">
+        <a href={`${REPO_URL}/tree/arena/22e2bff8-viral-3d-shorts/pilot-01-hold-your-breath`} target="_blank" rel="noreferrer">
           VIEW SOURCE ON GITHUB ↗
         </a>
       </footer>
