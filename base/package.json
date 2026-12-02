@@ -1,0 +1,47 @@
+{
+  "name": "strengthened-painted-short-base",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "compositions": "node scripts/with-chromium.mjs compositions src/index.ts",
+    "still": "node scripts/with-chromium.mjs still src/index.ts PainterlySmoke out/smoke.png --frame=0",
+    "smoke:skill": "node scripts/with-chromium.mjs render src/index.ts BridgeSkillExample out/bridge-skill-smoke-10s.mp4 --frames=0-299 --codec=h264 --crf=22 --scale=0.5 --concurrency=1",
+    "smoke:render": "node scripts/with-chromium.mjs render src/index.ts PainterlySmoke out/painterly-smoke.mp4 --codec=h264 --crf=22 --scale=0.5 --concurrency=1",
+    "pilot4:still": "node scripts/with-chromium.mjs still src/index.ts Pilot04Sleep out/pilot-04/still.png --frame=0",
+    "pilot4:draft": "node scripts/with-chromium.mjs render src/index.ts Pilot04Sleep out/pilot-04/draft.mp4 --codec=h264 --crf=23 --scale=0.5 --concurrency=1",
+    "pilot4:render": "node scripts/with-chromium.mjs render src/index.ts Pilot04Sleep out/pilot-04/pilot-04-sleep.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k --concurrency=1",
+    "stills": "node tools/render-stills.mjs",
+    "contact": "python3 tools/contact-sheet.py",
+    "qa:frames": "python3 tools/frame-qa.py",
+    "qa:loudness": "python3 tools/loudness.py"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.7",
+    "@react-three/fiber": "9.4.0",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/three": "4.0.548",
+    "@remotion/player": "4.0.548",
+    "@remotion/layout-utils": "4.0.548",
+    "matter-js": "0.20.0",
+    "@fontsource-variable/inter": "5.2.8",
+    "postprocessing": "6.39.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@sparticuz/chromium": "158.0.0",
+    "@types/matter-js": "0.20.2",
+    "@types/node": "22.18.0",
+    "@types/react": "19.2.0",
+    "@types/react-dom": "19.2.0",
+    "@types/three": "0.175.0",
+    "typescript": "5.9.3"
+  }
+}

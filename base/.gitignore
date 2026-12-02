@@ -1,0 +1,7 @@
+# Local render output and machine-specific environments
+.venv/
+__pycache__/
+*.py[cod]
+out/
+node_modules/
+.cache/
