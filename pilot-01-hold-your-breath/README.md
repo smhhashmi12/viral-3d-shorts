@@ -12,7 +12,11 @@
 
 ## Run the live-code preview
 
-Requires Node.js 22 or newer.
+**Published preview:** https://viral-3d-shorts.vercel.app
+
+**Final video and delivery links:** [`DELIVERY.md`](DELIVERY.md)
+
+Requires Node.js 22 or newer for local development.
 
 ```bash
 npm ci
