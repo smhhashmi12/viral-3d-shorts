@@ -42,6 +42,27 @@ Nine full-resolution Remotion frames were rendered at frames 0, 114, 240, 360, 5
 - The minimal Linux image also needed Chromium's bundled AL2023 libraries; the render wrapper now loads them explicitly.
 - A two-tab render with an extra `--gl=angle` flag failed to create WebGL contexts. A 30-frame H.264/AAC test then passed after removing that duplicate flag and using one tab with the wrapper's working SwiftShader flags. The master uses this tested configuration.
 
-## Master QA
+## Master QA — passed
 
-Full MP4 stream and signal QA results are recorded here after `scripts/qa.py` completes. The machine-readable source of truth is `out/qa/report.json` (generated artifacts are intentionally not committed to Git).
+The complete Remotion H.264/AAC render decoded without errors. `scripts/qa.py` passed every automated check on the encoded MP4:
+
+| Check | Result |
+|---|---|
+| Container duration | 38.02 s (38.00 s picture plus AAC container padding) |
+| Video | H.264, 1080 × 1920, 30 fps, yuv420p |
+| Audio | AAC, 48 kHz, stereo |
+| Integrated loudness | −15.3 LUFS |
+| True peak | −1.5 dBTP |
+| Black-segment detection | None |
+| Frozen-segment detection | None |
+| Long digital silence check | None ≥ 1 s at −45 dB |
+| File size | 10,984,470 bytes |
+| Encoded-video contact sheet | Reviewed; matches approved compositions |
+
+Automated source-of-truth artifacts: `out/qa/report.json`, `out/qa/probe.txt`, `out/qa/signal.txt`, and `out/qa/contact-sheet.jpg` (generated artifacts are intentionally not committed to Git). Technical signal checks are not a substitute for a final human phone-speaker/headphone listening pass.
+
+## Remaining production notes
+
+- Vite reports a large initial JavaScript chunk (about 2.13 MB / 606 kB gzip). This is acceptable for the pilot but route-level/code-split loading is the next web-performance improvement.
+- The production dependency audit is clean. Six high-severity audit notices remain in Remotion's local development-server dependency chain; they are not shipped in the static web bundle.
+- Before paid distribution, check retention and subtitle obstruction in the actual target Shorts player, and audition the mix on phone speakers and headphones.
