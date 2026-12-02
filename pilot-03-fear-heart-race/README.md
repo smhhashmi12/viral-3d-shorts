@@ -40,4 +40,6 @@ OPENBLAS_NUM_THREADS=1 npm run qa
 npm run web
 ```
 
+A clean exported Pilot 03 tree, with fresh Node/Python dependencies and the already-installed pinned skill, reproduced the delivered MP4's SHA-256 and passed all 24 automated QA checks without the ignored original audio intermediates. `node_modules/`, `.venv/`, the skill cache, generated art and `output/` are not included in Git; the commands above recreate them. The `git show` step requires the repository history to contain the specified source commit.
+
 The edit checks the clean old-caption strip against all 1,078 original artwork frames before applying it. It holds the last half-second of the existing teaser, rather than synthesizing a new ending. Video is re-encoded because burned-in captions changed; the original AAC is stream-copied. The legacy `qa/technical-validation.json` describes the original B2 render, not independent acceptance of the revised MP4. `scripts/build-site-staged.mjs` builds the three preview routes from a disposable repository export without building in the earlier pilot working folders.
