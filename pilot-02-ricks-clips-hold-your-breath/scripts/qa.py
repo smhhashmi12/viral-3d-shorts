@@ -76,7 +76,7 @@ def main() -> None:
     QA.mkdir(parents=True, exist_ok=True)
 
     # A complete decode (not merely container headers) catches damaged streams.
-    probe = run(["-i", str(VIDEO), "-f", "null", "-"])
+    probe = run(["-xerror", "-i", str(VIDEO), "-f", "null", "-"])
     (QA / "probe.txt").write_text(probe)
     duration_match = re.search(r"Duration: (\d+):(\d+):(\d+(?:\.\d+)?)", probe)
     video_match = re.search(r"Video: (\w+).*?(\d{3,4})x(\d{3,4}).*?(\d+(?:\.\d+)?) fps", probe)

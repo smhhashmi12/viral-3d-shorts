@@ -2,6 +2,8 @@
 
 An original, 40-second vertical science short: a 2D stickman in a textured 3D room holds his breath; the camera moves into a body cutaway and returns for his gasp. Pilot 01 remains untouched in its own folder.
 
+See [`DELIVERY.md`](DELIVERY.md) for the video, preview, source links and verification results.
+
 ## What changed from Pilot 01
 
 - A newly drawn, expressive 2D hero is lit as a billboard inside a painterly Three.js room rather than presented as a primarily anatomical diagram.
