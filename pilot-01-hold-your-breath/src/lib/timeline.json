@@ -1,0 +1,116 @@
+{
+  "title": "What happens inside your body when you hold your breath?",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSeconds": 38,
+  "stages": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 3.4,
+      "index": "00 / THE HOLD",
+      "title": "Hold your breath... and THIS happens inside you",
+      "shortTitle": "THE HOLD"
+    },
+    {
+      "id": "chemistry",
+      "start": 3.4,
+      "end": 10.4,
+      "index": "01 / GAS EXCHANGE PAUSES",
+      "title": "YOUR CELLS KEEP WORKING",
+      "shortTitle": "O₂ DOWN · CO₂ UP"
+    },
+    {
+      "id": "brain",
+      "start": 10.4,
+      "end": 16.6,
+      "index": "02 / CHEMICAL SIGNAL",
+      "title": "YOUR BRAIN GETS THE MESSAGE",
+      "shortTitle": "BREATHE NOW"
+    },
+    {
+      "id": "trigger",
+      "start": 16.6,
+      "end": 21,
+      "index": "03 / THE EARLY TRIGGER",
+      "title": "CO₂ IS THE MAIN EARLY ALARM",
+      "shortTitle": "THE CO₂ TRIGGER"
+    },
+    {
+      "id": "diaphragm",
+      "start": 21,
+      "end": 28.4,
+      "index": "04 / THE URGE GETS PHYSICAL",
+      "title": "YOUR DIAPHRAGM JOINS IN",
+      "shortTitle": "INVOLUNTARY CONTRACTIONS"
+    },
+    {
+      "id": "protection",
+      "start": 28.4,
+      "end": 36,
+      "index": "05 / BUILT-IN PROTECTION",
+      "title": "THE URGE HAS A JOB",
+      "shortTitle": "PROTECT THE AIR SUPPLY"
+    },
+    {
+      "id": "next",
+      "start": 36,
+      "end": 38,
+      "index": "NEXT / BODY UNDER STRESS",
+      "title": "WHY FEAR MAKES YOUR HEART RACE",
+      "shortTitle": "NEXT: FEAR + HEART"
+    }
+  ],
+  "voice": [
+    {
+      "id": "hook",
+      "file": "01-hook.mp3",
+      "start": 0.05,
+      "duration": 3.15,
+      "text": "Hold your breath... and this happens inside you."
+    },
+    {
+      "id": "chemistry",
+      "file": "02-oxygen-co2.mp3",
+      "start": 3.45,
+      "duration": 6.75,
+      "text": "At first, nothing feels different. But your cells keep using oxygen, while carbon dioxide builds up in your blood."
+    },
+    {
+      "id": "brain",
+      "file": "03-brain-signal.mp3",
+      "start": 10.4,
+      "duration": 5.95,
+      "text": "Sensors detect the changing chemistry, and your brain's breathing network sends one urgent message: breathe now."
+    },
+    {
+      "id": "trigger",
+      "file": "04-co2-trigger.mp3",
+      "start": 16.55,
+      "duration": 4.25,
+      "text": "And rising carbon dioxide is the main early trigger, not a sudden lack of oxygen."
+    },
+    {
+      "id": "diaphragm",
+      "file": "05-diaphragm.mp3",
+      "start": 21.1,
+      "duration": 5.6,
+      "text": "Keep holding, and your diaphragm may begin contracting on its own, trying to pull in air."
+    },
+    {
+      "id": "protection",
+      "file": "06-protection.mp3",
+      "start": 28.35,
+      "duration": 4.7,
+      "text": "So that urge isn't weakness. It's your body protecting its oxygen supply."
+    },
+    {
+      "id": "next",
+      "file": "07-next-hook.mp3",
+      "start": 36,
+      "duration": 2,
+      "text": "Next: your racing heart."
+    }
+  ]
+}

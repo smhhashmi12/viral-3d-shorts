@@ -1,0 +1,156 @@
+{
+  "file": "fear-heart-race.mp4",
+  "bytes": 2213560,
+  "sha256": "d1d4a31eadd18ec3e8ab5e652878d271db60ec76fff4970cbb1713360d21a91c",
+  "md5": "e9df88c5bbff87b90572243916eee64a",
+  "duration_seconds": 36.2,
+  "video": {
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "frames": 1086
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_seconds": 35.933,
+    "integrated_lufs": -16.3,
+    "true_peak_dbfs": -1.4,
+    "aac_packet_sha256": "ab348efcfad30bb9991fd45af2ff339c51a0d899ffed0db3ccfa927ee186e195",
+    "original_aac_packet_sha256": "ab348efcfad30bb9991fd45af2ff339c51a0d899ffed0db3ccfa927ee186e195",
+    "mix_reference": "audio/generated/master.wav",
+    "mix_correlation": 0.9997,
+    "mix_offset_samples_at_8khz": 0,
+    "narration_window_rms_dbfs": {
+      "1": -17.9,
+      "2": -18.2,
+      "3": -17.5,
+      "4": -18.4,
+      "5": -19.9,
+      "6": -17.2,
+      "7": -16.8,
+      "8": -18.1,
+      "9": -17.4,
+      "10": -17.3
+    },
+    "narration_source_correlations": {
+      "1": {
+        "source": "01-hook.mp3",
+        "correlation": 0.987,
+        "offset_samples_at_8khz": 0
+      },
+      "2": {
+        "source": "02-crash.mp3",
+        "correlation": 0.9979,
+        "offset_samples_at_8khz": 0
+      },
+      "3": {
+        "source": "03-amygdala.mp3",
+        "correlation": 0.9974,
+        "offset_samples_at_8khz": 0
+      },
+      "4": {
+        "source": "04-adrenaline.mp3",
+        "correlation": 0.9973,
+        "offset_samples_at_8khz": 0
+      },
+      "5": {
+        "source": "05-heart.mp3",
+        "correlation": 0.9767,
+        "offset_samples_at_8khz": 0
+      },
+      "6": {
+        "source": "06-blood.mp3",
+        "correlation": 0.993,
+        "offset_samples_at_8khz": 0
+      },
+      "7": {
+        "source": "07-breath.mp3",
+        "correlation": 0.9982,
+        "offset_samples_at_8khz": 0
+      },
+      "8": {
+        "source": "08-book.mp3",
+        "correlation": 0.9957,
+        "offset_samples_at_8khz": 0
+      },
+      "9": {
+        "source": "09-relief.mp3",
+        "correlation": 0.9977,
+        "offset_samples_at_8khz": 0
+      },
+      "10": {
+        "source": "10-next.mp3",
+        "correlation": 0.9973,
+        "offset_samples_at_8khz": 0
+      }
+    },
+    "stem_evidence": {
+      "reconstruction_vs_original_unmastered": 1.0,
+      "reconstruction_vs_encoded_mix": 0.9984,
+      "estimated_full_timeline_rms_dbfs": {
+        "voice": -17.8,
+        "music": -42.4,
+        "sfx": -40.6
+      },
+      "music_only_window_seconds": [
+        33.3,
+        35.2
+      ],
+      "music_only_window_rms_dbfs": -41.3,
+      "music_only_source_correlation": 1.0,
+      "book_sfx_residual_correlation": 0.978,
+      "heartbeat_sfx_residual_correlation": 0.9691,
+      "scope": "Component estimates and correlations from decoded audio; the bed is deliberately quiet. Perceived intelligibility and balance require human listening."
+    }
+  },
+  "black_events": [],
+  "tail_frame_mean_luma": [
+    218.5,
+    218.5,
+    218.5,
+    218.5,
+    218.5,
+    218.5
+  ],
+  "detected_freeze_starts_for_manual_review": [
+    7.466667,
+    9.233333,
+    14.6,
+    18.233333,
+    19.833333,
+    22.033333,
+    25.2,
+    29.4
+  ],
+  "long_silence_starts": [],
+  "checks": {
+    "full_decode": true,
+    "native_1080_by_1920": true,
+    "30_fps": true,
+    "frame_count_matches_revised_timeline": true,
+    "duration_30_to_45_seconds": true,
+    "video_reaches_36_2_seconds": true,
+    "h264_and_aac": true,
+    "stereo_48khz": true,
+    "integrated_loudness_near_minus_16_lufs": true,
+    "true_peak_below_zero": true,
+    "no_detected_black_frames": true,
+    "all_six_frames_at_and_after_36_seconds_are_not_black": true,
+    "no_silence_longer_than_one_second": true,
+    "aac_packets_identical_to_previous_master": true,
+    "encoded_mix_correlates_with_master": true,
+    "all_ten_narration_windows_have_signal": true,
+    "all_ten_narration_sources_present_in_encoded_audio": true,
+    "music_present_in_music_only_window": true,
+    "book_and_heartbeat_sfx_detected": true,
+    "captions_cover_script_in_order": true,
+    "one_complete_sentence_per_card": true,
+    "all_card_bounds_are_in_conservative_safe_rectangle": true,
+    "encoded_cards_and_restored_strip_match_all_42_sampled_frames": true,
+    "complete_teaser_card_held_to_end": true
+  },
+  "scope": "Automated measurements and sampled encoded frames only; no human listening, subjective mix-balance judgment, caption-sync judgment or in-platform phone review is implied."
+}

@@ -1,0 +1,387 @@
+{
+  "scope": "Encoded-frame pixel comparisons at cue start, midpoint, and final frame. These verify the actual caption artwork and cleared original strip, not speech alignment or platform UI.",
+  "video_sha256": "d1d4a31eadd18ec3e8ab5e652878d271db60ec76fff4970cbb1713360d21a91c",
+  "samples": [
+    {
+      "cue": 1,
+      "kind": "start",
+      "frame": 4,
+      "time": 0.133,
+      "card_mean_abs_error": 1.69,
+      "restored_strip_mean_abs_error": 1.12,
+      "passes": true
+    },
+    {
+      "cue": 1,
+      "kind": "middle",
+      "frame": 21,
+      "time": 0.7,
+      "card_mean_abs_error": 1.549,
+      "restored_strip_mean_abs_error": 1.121,
+      "passes": true
+    },
+    {
+      "cue": 1,
+      "kind": "end",
+      "frame": 39,
+      "time": 1.3,
+      "card_mean_abs_error": 1.538,
+      "restored_strip_mean_abs_error": 1.121,
+      "passes": true
+    },
+    {
+      "cue": 2,
+      "kind": "start",
+      "frame": 40,
+      "time": 1.333,
+      "card_mean_abs_error": 1.551,
+      "restored_strip_mean_abs_error": 1.122,
+      "passes": true
+    },
+    {
+      "cue": 2,
+      "kind": "middle",
+      "frame": 77,
+      "time": 2.567,
+      "card_mean_abs_error": 1.53,
+      "restored_strip_mean_abs_error": 1.121,
+      "passes": true
+    },
+    {
+      "cue": 2,
+      "kind": "end",
+      "frame": 114,
+      "time": 3.8,
+      "card_mean_abs_error": 1.531,
+      "restored_strip_mean_abs_error": 1.121,
+      "passes": true
+    },
+    {
+      "cue": 3,
+      "kind": "start",
+      "frame": 122,
+      "time": 4.067,
+      "card_mean_abs_error": 1.565,
+      "restored_strip_mean_abs_error": 1.123,
+      "passes": true
+    },
+    {
+      "cue": 3,
+      "kind": "middle",
+      "frame": 139,
+      "time": 4.633,
+      "card_mean_abs_error": 1.488,
+      "restored_strip_mean_abs_error": 1.122,
+      "passes": true
+    },
+    {
+      "cue": 3,
+      "kind": "end",
+      "frame": 156,
+      "time": 5.2,
+      "card_mean_abs_error": 1.492,
+      "restored_strip_mean_abs_error": 1.121,
+      "passes": true
+    },
+    {
+      "cue": 4,
+      "kind": "start",
+      "frame": 166,
+      "time": 5.533,
+      "card_mean_abs_error": 1.546,
+      "restored_strip_mean_abs_error": 1.12,
+      "passes": true
+    },
+    {
+      "cue": 4,
+      "kind": "middle",
+      "frame": 180,
+      "time": 6,
+      "card_mean_abs_error": 1.522,
+      "restored_strip_mean_abs_error": 1.12,
+      "passes": true
+    },
+    {
+      "cue": 4,
+      "kind": "end",
+      "frame": 194,
+      "time": 6.467,
+      "card_mean_abs_error": 1.522,
+      "restored_strip_mean_abs_error": 1.12,
+      "passes": true
+    },
+    {
+      "cue": 5,
+      "kind": "start",
+      "frame": 202,
+      "time": 6.733,
+      "card_mean_abs_error": 1.559,
+      "restored_strip_mean_abs_error": 1.466,
+      "passes": true
+    },
+    {
+      "cue": 5,
+      "kind": "middle",
+      "frame": 239,
+      "time": 7.967,
+      "card_mean_abs_error": 1.537,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 5,
+      "kind": "end",
+      "frame": 276,
+      "time": 9.2,
+      "card_mean_abs_error": 1.538,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 6,
+      "kind": "start",
+      "frame": 277,
+      "time": 9.233,
+      "card_mean_abs_error": 1.495,
+      "restored_strip_mean_abs_error": 1.468,
+      "passes": true
+    },
+    {
+      "cue": 6,
+      "kind": "middle",
+      "frame": 316,
+      "time": 10.533,
+      "card_mean_abs_error": 1.474,
+      "restored_strip_mean_abs_error": 1.468,
+      "passes": true
+    },
+    {
+      "cue": 6,
+      "kind": "end",
+      "frame": 356,
+      "time": 11.867,
+      "card_mean_abs_error": 1.474,
+      "restored_strip_mean_abs_error": 1.468,
+      "passes": true
+    },
+    {
+      "cue": 7,
+      "kind": "start",
+      "frame": 360,
+      "time": 12,
+      "card_mean_abs_error": 1.527,
+      "restored_strip_mean_abs_error": 1.466,
+      "passes": true
+    },
+    {
+      "cue": 7,
+      "kind": "middle",
+      "frame": 397,
+      "time": 13.233,
+      "card_mean_abs_error": 1.504,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 7,
+      "kind": "end",
+      "frame": 434,
+      "time": 14.467,
+      "card_mean_abs_error": 1.505,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 8,
+      "kind": "start",
+      "frame": 438,
+      "time": 14.6,
+      "card_mean_abs_error": 1.471,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 8,
+      "kind": "middle",
+      "frame": 488,
+      "time": 16.267,
+      "card_mean_abs_error": 1.463,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 8,
+      "kind": "end",
+      "frame": 539,
+      "time": 17.967,
+      "card_mean_abs_error": 1.463,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 9,
+      "kind": "start",
+      "frame": 547,
+      "time": 18.233,
+      "card_mean_abs_error": 1.539,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 9,
+      "kind": "middle",
+      "frame": 566,
+      "time": 18.867,
+      "card_mean_abs_error": 1.522,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 9,
+      "kind": "end",
+      "frame": 585,
+      "time": 19.5,
+      "card_mean_abs_error": 1.518,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 10,
+      "kind": "start",
+      "frame": 595,
+      "time": 19.833,
+      "card_mean_abs_error": 1.528,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 10,
+      "kind": "middle",
+      "frame": 623,
+      "time": 20.767,
+      "card_mean_abs_error": 1.516,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 10,
+      "kind": "end",
+      "frame": 651,
+      "time": 21.7,
+      "card_mean_abs_error": 1.518,
+      "restored_strip_mean_abs_error": 1.467,
+      "passes": true
+    },
+    {
+      "cue": 11,
+      "kind": "start",
+      "frame": 661,
+      "time": 22.033,
+      "card_mean_abs_error": 1.486,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 11,
+      "kind": "middle",
+      "frame": 690,
+      "time": 23,
+      "card_mean_abs_error": 1.476,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 11,
+      "kind": "end",
+      "frame": 719,
+      "time": 23.967,
+      "card_mean_abs_error": 1.476,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 12,
+      "kind": "start",
+      "frame": 723,
+      "time": 24.1,
+      "card_mean_abs_error": 1.584,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 12,
+      "kind": "middle",
+      "frame": 735,
+      "time": 24.5,
+      "card_mean_abs_error": 1.546,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 12,
+      "kind": "end",
+      "frame": 747,
+      "time": 24.9,
+      "card_mean_abs_error": 1.546,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 13,
+      "kind": "start",
+      "frame": 756,
+      "time": 25.2,
+      "card_mean_abs_error": 1.537,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 13,
+      "kind": "middle",
+      "frame": 811,
+      "time": 27.033,
+      "card_mean_abs_error": 1.517,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 13,
+      "kind": "end",
+      "frame": 867,
+      "time": 28.9,
+      "card_mean_abs_error": 1.516,
+      "restored_strip_mean_abs_error": 1.118,
+      "passes": true
+    },
+    {
+      "cue": 14,
+      "kind": "start",
+      "frame": 882,
+      "time": 29.4,
+      "card_mean_abs_error": 1.509,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 14,
+      "kind": "middle",
+      "frame": 983,
+      "time": 32.767,
+      "card_mean_abs_error": 1.493,
+      "restored_strip_mean_abs_error": 1.117,
+      "passes": true
+    },
+    {
+      "cue": 14,
+      "kind": "end",
+      "frame": 1085,
+      "time": 36.167,
+      "card_mean_abs_error": 1.493,
+      "restored_strip_mean_abs_error": 1.118,
+      "passes": true
+    }
+  ],
+  "max_card_mean_abs_error": 1.69,
+  "max_restored_strip_mean_abs_error": 1.468,
+  "all_samples_pass": true
+}

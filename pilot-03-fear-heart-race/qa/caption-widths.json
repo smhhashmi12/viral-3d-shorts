@@ -1,0 +1,405 @@
+{
+  "scope": "Measured card and glyph layout on the 1080x1920 encoded canvas; actual caption timing and in-app chrome still require human review.",
+  "source_sha256": "08cf06980452329c826d081fec4b597e573821403401e0b008ac86e7c51887b7",
+  "duration_seconds": 36.2,
+  "frame_rate": 30,
+  "safe_rectangle_px": {
+    "left": 65,
+    "right": 928,
+    "top": 154,
+    "bottom": 1440
+  },
+  "style": {
+    "font": "Noto Sans",
+    "weight": 600,
+    "font_size_px": 57,
+    "line_height_px": 74,
+    "fill": "#fffaf0",
+    "ink": "#30322b",
+    "border": "#5f5b50",
+    "border_width_px": 3,
+    "max_card_width_px": 840,
+    "horizontal_padding_px": 31,
+    "vertical_padding_px": 20,
+    "center_x_px": 500,
+    "bottom_px": 1420,
+    "overlay_y_px": 1180,
+    "overlay_height_px": 240
+  },
+  "strip": {
+    "x": 0,
+    "y": 1445,
+    "w": 1080,
+    "h": 140,
+    "feather": 12
+  },
+  "original_box_y_px": [
+    1469.775,
+    1560.9
+  ],
+  "old_strip_proof": "all 1078 original frames",
+  "patches": [
+    {
+      "file": "clean-7c2705965491.png",
+      "ranges": [
+        {
+          "start_frame": 0,
+          "end_frame": 121
+        },
+        {
+          "start_frame": 121,
+          "end_frame": 201
+        },
+        {
+          "start_frame": 661,
+          "end_frame": 723
+        },
+        {
+          "start_frame": 723,
+          "end_frame": 882
+        },
+        {
+          "start_frame": 882,
+          "end_frame": 1086
+        }
+      ],
+      "shots": [
+        "startle",
+        "freeze",
+        "book-reveal",
+        "safe-and-slowing",
+        "sleep-teaser"
+      ]
+    },
+    {
+      "file": "clean-95c5b1855db3.png",
+      "ranges": [
+        {
+          "start_frame": 201,
+          "end_frame": 277
+        },
+        {
+          "start_frame": 277,
+          "end_frame": 359
+        },
+        {
+          "start_frame": 359,
+          "end_frame": 438
+        },
+        {
+          "start_frame": 438,
+          "end_frame": 547
+        },
+        {
+          "start_frame": 547,
+          "end_frame": 661
+        }
+      ],
+      "shots": [
+        "brain-alarm",
+        "adrenaline",
+        "heart-beats",
+        "blood-to-muscles",
+        "breath-and-hands"
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "text": "Scared?",
+      "start": 0.12,
+      "end": 1.31,
+      "lines": [
+        "Scared?"
+      ],
+      "line_widths_px": [
+        204.97
+      ],
+      "box": {
+        "left": 366.5,
+        "right": 633.5,
+        "top": 1306,
+        "bottom": 1420,
+        "width": 267,
+        "height": 114
+      },
+      "fits": true
+    },
+    {
+      "text": "Your heart is already racing — here's why.",
+      "start": 1.31,
+      "end": 3.82,
+      "lines": [
+        "Your heart is already",
+        "racing — here's why."
+      ],
+      "line_widths_px": [
+        549.94,
+        550.05
+      ],
+      "box": {
+        "left": 193.5,
+        "right": 806.5,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 613,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "A sudden crash.",
+      "start": 4.04,
+      "end": 5.22,
+      "lines": [
+        "A sudden crash."
+      ],
+      "line_widths_px": [
+        425.62
+      ],
+      "box": {
+        "left": 256,
+        "right": 744,
+        "top": 1306,
+        "bottom": 1420,
+        "width": 488,
+        "height": 114
+      },
+      "fits": true
+    },
+    {
+      "text": "He freezes.",
+      "start": 5.52,
+      "end": 6.48,
+      "lines": [
+        "He freezes."
+      ],
+      "line_widths_px": [
+        296.46
+      ],
+      "box": {
+        "left": 320.5,
+        "right": 679.5,
+        "top": 1306,
+        "bottom": 1420,
+        "width": 359,
+        "height": 114
+      },
+      "fits": true
+    },
+    {
+      "text": "His brain's amygdala sounds the alarm.",
+      "start": 6.71,
+      "end": 9.23,
+      "lines": [
+        "His brain's amygdala",
+        "sounds the alarm."
+      ],
+      "line_widths_px": [
+        554.21,
+        482.96
+      ],
+      "box": {
+        "left": 191.5,
+        "right": 808.5,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 617,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "That signal helps trigger the release of adrenaline.",
+      "start": 9.23,
+      "end": 11.88,
+      "lines": [
+        "That signal helps trigger",
+        "the release of adrenaline."
+      ],
+      "line_widths_px": [
+        651.97,
+        680.18
+      ],
+      "box": {
+        "left": 128.5,
+        "right": 871.5,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 743,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "Now his heart beats faster and harder.",
+      "start": 11.98,
+      "end": 14.5,
+      "lines": [
+        "Now his heart beats",
+        "faster and harder."
+      ],
+      "line_widths_px": [
+        533.69,
+        473.56
+      ],
+      "box": {
+        "left": 202,
+        "right": 798,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 596,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "More blood is sent toward his muscles, ready for action.",
+      "start": 14.59,
+      "end": 17.97,
+      "lines": [
+        "More blood is sent toward",
+        "his muscles, ready for action."
+      ],
+      "line_widths_px": [
+        699.22,
+        777.02
+      ],
+      "box": {
+        "left": 80,
+        "right": 920,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 840,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "His breathing quickens.",
+      "start": 18.22,
+      "end": 19.51,
+      "lines": [
+        "His breathing quickens."
+      ],
+      "line_widths_px": [
+        628.99
+      ],
+      "box": {
+        "left": 154.5,
+        "right": 845.5,
+        "top": 1306,
+        "bottom": 1420,
+        "width": 691,
+        "height": 114
+      },
+      "fits": true
+    },
+    {
+      "text": "His hands might shake, too.",
+      "start": 19.83,
+      "end": 21.72,
+      "lines": [
+        "His hands might shake, too."
+      ],
+      "line_widths_px": [
+        744.36
+      ],
+      "box": {
+        "left": 96.5,
+        "right": 903.5,
+        "top": 1306,
+        "bottom": 1420,
+        "width": 807,
+        "height": 114
+      },
+      "fits": true
+    },
+    {
+      "text": "But wait — it's only a book falling.",
+      "start": 22.02,
+      "end": 23.99,
+      "lines": [
+        "But wait — it's",
+        "only a book falling."
+      ],
+      "line_widths_px": [
+        381.22,
+        505.65
+      ],
+      "box": {
+        "left": 216,
+        "right": 784,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 568,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "He's safe.",
+      "start": 24.09,
+      "end": 24.93,
+      "lines": [
+        "He's safe."
+      ],
+      "line_widths_px": [
+        253.36
+      ],
+      "box": {
+        "left": 342,
+        "right": 658,
+        "top": 1306,
+        "bottom": 1420,
+        "width": 316,
+        "height": 114
+      },
+      "fits": true
+    },
+    {
+      "text": "The alarm eases, and his heart gradually slows.",
+      "start": 25.17,
+      "end": 28.91,
+      "lines": [
+        "The alarm eases, and his",
+        "heart gradually slows."
+      ],
+      "line_widths_px": [
+        659.49,
+        586.02
+      ],
+      "box": {
+        "left": 139,
+        "right": 861,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 722,
+        "height": 188
+      },
+      "fits": true
+    },
+    {
+      "text": "Next: What happens inside you when you don't sleep?",
+      "start": 29.4,
+      "end": 36.2,
+      "lines": [
+        "Next: What happens inside",
+        "you when you don't sleep?"
+      ],
+      "line_widths_px": [
+        716.72,
+        707.94
+      ],
+      "box": {
+        "left": 110.5,
+        "right": 889.5,
+        "top": 1232,
+        "bottom": 1420,
+        "width": 779,
+        "height": 188
+      },
+      "fits": true
+    }
+  ]
+}

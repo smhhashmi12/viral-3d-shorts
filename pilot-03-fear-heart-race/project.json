@@ -1,0 +1,1841 @@
+{
+  "version": 1,
+  "style": "B2",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": {
+    "path": "audio/generated/master.wav",
+    "lead": 0,
+    "tail": 0,
+    "contains_sfx": true
+  },
+  "captions": [
+    {
+      "start": 0.12,
+      "end": 1.02,
+      "text": "Scared?"
+    },
+    {
+      "start": 1.31,
+      "end": 2.95,
+      "text": "Your heart is already racing"
+    },
+    {
+      "start": 2.95,
+      "end": 3.82,
+      "text": "— here's why."
+    },
+    {
+      "start": 4.04,
+      "end": 5.22,
+      "text": "A sudden crash."
+    },
+    {
+      "start": 5.52,
+      "end": 6.48,
+      "text": "He freezes."
+    },
+    {
+      "start": 6.71,
+      "end": 7.82,
+      "text": "His brain's amygdala"
+    },
+    {
+      "start": 7.82,
+      "end": 9.23,
+      "text": "sounds the alarm."
+    },
+    {
+      "start": 9.23,
+      "end": 10.49,
+      "text": "That signal helps trigger"
+    },
+    {
+      "start": 10.49,
+      "end": 11.88,
+      "text": "the release of adrenaline."
+    },
+    {
+      "start": 11.98,
+      "end": 12.97,
+      "text": "Now his heart beats"
+    },
+    {
+      "start": 12.97,
+      "end": 14.5,
+      "text": "faster and harder."
+    },
+    {
+      "start": 14.59,
+      "end": 15.5,
+      "text": "More blood is sent"
+    },
+    {
+      "start": 15.5,
+      "end": 16.58,
+      "text": "toward his muscles,"
+    },
+    {
+      "start": 16.94,
+      "end": 17.97,
+      "text": "ready for action."
+    },
+    {
+      "start": 18.22,
+      "end": 19.51,
+      "text": "His breathing quickens."
+    },
+    {
+      "start": 19.83,
+      "end": 21.72,
+      "text": "His hands might shake, too."
+    },
+    {
+      "start": 22.02,
+      "end": 22.55,
+      "text": "But wait —"
+    },
+    {
+      "start": 22.55,
+      "end": 23.99,
+      "text": "it's only a book falling."
+    },
+    {
+      "start": 24.09,
+      "end": 24.93,
+      "text": "He's safe."
+    },
+    {
+      "start": 25.17,
+      "end": 26.45,
+      "text": "The alarm eases,"
+    },
+    {
+      "start": 26.74,
+      "end": 28.91,
+      "text": "and his heart gradually slows"
+    },
+    {
+      "start": 29.4,
+      "end": 30.14,
+      "text": "Next:"
+    },
+    {
+      "start": 30.46,
+      "end": 31.7,
+      "text": "What happens inside you"
+    },
+    {
+      "start": 31.7,
+      "end": 33.1,
+      "text": "when you don't sleep?"
+    }
+  ],
+  "shots": [
+    {
+      "id": "startle",
+      "start": 0,
+      "end": 4.033333333333333,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s1-background",
+          "path": "art/generated/room.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s1-hook1",
+          "text": "Scared?",
+          "x": 135,
+          "y": 210,
+          "w": 930,
+          "size": 140,
+          "color": "#a8644f"
+        },
+        {
+          "type": "text",
+          "id": "s1-hook2",
+          "text": "Your heart is already racing — here's why.",
+          "x": 135,
+          "y": 355,
+          "w": 940,
+          "size": 126,
+          "color": "#3d4038"
+        },
+        {
+          "type": "image",
+          "id": "s1-book",
+          "path": "art/generated/book.png",
+          "x": 850,
+          "y": 610,
+          "w": 160,
+          "motion": {
+            "role": "prop",
+            "reason": "The book falls from the shelf and strikes the floor, causing the startle."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 850,
+              "y": 610,
+              "angle": -0.08
+            },
+            {
+              "t": 0.28,
+              "x": 880,
+              "y": 850,
+              "angle": 0.1
+            },
+            {
+              "t": 0.65,
+              "x": 920,
+              "y": 1350,
+              "angle": 1.35
+            },
+            {
+              "t": 0.88,
+              "x": 908,
+              "y": 1357,
+              "angle": 1.43
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s1-hero-calm",
+          "path": "art/generated/hero-normal.png",
+          "x": 200,
+          "y": 630,
+          "w": 600,
+          "to": 0.32
+        },
+        {
+          "type": "image",
+          "id": "s1-hero-jump",
+          "path": "art/generated/hero-jump.png",
+          "x": 200,
+          "y": 630,
+          "w": 600,
+          "from": 0.32,
+          "to": 1.15,
+          "motion": {
+            "role": "actor",
+            "reason": "The hero springs upward with widened eyes and raised hands in response to the impact."
+          },
+          "keys": [
+            {
+              "t": 0.32,
+              "y": 630
+            },
+            {
+              "t": 0.61,
+              "y": 500
+            },
+            {
+              "t": 0.92,
+              "y": 552
+            },
+            {
+              "t": 1.15,
+              "y": 630
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s1-hero-chest",
+          "path": "art/generated/hero-chest.png",
+          "x": 200,
+          "y": 630,
+          "w": 600,
+          "from": 1.15,
+          "motion": {
+            "role": "actor",
+            "reason": "He lands and recoils with one hand on his chest after the sudden sound."
+          },
+          "keys": [
+            {
+              "t": 1.15,
+              "y": 630
+            },
+            {
+              "t": 1.55,
+              "y": 640
+            },
+            {
+              "t": 2.35,
+              "y": 634
+            },
+            {
+              "t": 3.15,
+              "y": 640
+            },
+            {
+              "t": 4.033333333333333,
+              "y": 636
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "A vertical reading nook makes the falling book, jumping hero, full hook and separate caption band visible together.",
+        "background_ids": [
+          "s1-background"
+        ],
+        "regions": [
+          {
+            "id": "s1-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s1-hero-calm",
+              "s1-hero-jump",
+              "s1-hero-chest"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s1-prop-region",
+            "role": "prop",
+            "layer_ids": [
+              "s1-book"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the relevant prop and its full movement visible within the portrait stage."
+          },
+          {
+            "id": "s1-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s1-hook1",
+              "s1-hook2"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "freeze",
+      "start": 4.033333333333333,
+      "end": 6.7,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s2-background",
+          "path": "art/generated/room.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s2-heading",
+          "text": "What was that?",
+          "x": 150,
+          "y": 250,
+          "w": 920,
+          "size": 102,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s2-fallen-book",
+          "path": "art/generated/book-flat.png",
+          "x": 760,
+          "y": 1472,
+          "w": 300,
+          "motion": {
+            "role": "prop",
+            "reason": "The fallen book makes a final small settling movement on the floor."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "y": 1460,
+              "angle": -0.035
+            },
+            {
+              "t": 0.5,
+              "y": 1472,
+              "angle": 0
+            },
+            {
+              "t": 0.9,
+              "y": 1470,
+              "angle": 0.01
+            },
+            {
+              "t": 1.2,
+              "y": 1472,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s2-hero-looking",
+          "path": "art/generated/hero-look.png",
+          "x": 180,
+          "y": 510,
+          "w": 660,
+          "motion": {
+            "role": "actor",
+            "reason": "The hero recoils toward the sound and holds a hand to his chest."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 184
+            },
+            {
+              "t": 0.55,
+              "x": 180
+            },
+            {
+              "t": 1.1,
+              "x": 181
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "A closer native portrait shows the hero frozen and looking toward the fallen book on the same floor.",
+        "background_ids": [
+          "s2-background"
+        ],
+        "regions": [
+          {
+            "id": "s2-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s2-hero-looking"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s2-prop-region",
+            "role": "prop",
+            "layer_ids": [
+              "s2-fallen-book"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the relevant prop and its full movement visible within the portrait stage."
+          },
+          {
+            "id": "s2-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s2-heading"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "brain-alarm",
+      "start": 6.7,
+      "end": 9.233333333333333,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s3-background",
+          "path": "art/generated/paper.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s3-heading",
+          "text": "The brain sounds an alarm",
+          "x": 135,
+          "y": 245,
+          "w": 940,
+          "size": 91,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s3-head",
+          "path": "art/generated/hero-head.png",
+          "x": 200,
+          "y": 460,
+          "w": 800,
+          "keys": [
+            {
+              "t": 0,
+              "x": 300,
+              "y": 564,
+              "w": 600
+            },
+            {
+              "t": 0.85,
+              "x": 200,
+              "y": 460,
+              "w": 800
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s3-brain",
+          "path": "art/generated/brain.png",
+          "x": 425,
+          "y": 660,
+          "w": 350,
+          "keys": [
+            {
+              "t": 0,
+              "x": 469,
+              "y": 714,
+              "w": 262.5
+            },
+            {
+              "t": 0.85,
+              "x": 425,
+              "y": 660,
+              "w": 350
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s3-rays",
+          "path": "art/generated/rays.png",
+          "x": 600,
+          "y": 775,
+          "w": 115,
+          "motion": {
+            "role": "information",
+            "reason": "A brief pulse calls attention to the amygdala within the hero’s head."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 600,
+              "y": 800,
+              "w": 79
+            },
+            {
+              "t": 0.45,
+              "x": 600,
+              "y": 787,
+              "w": 104
+            },
+            {
+              "t": 0.85,
+              "x": 600,
+              "y": 775,
+              "w": 105
+            },
+            {
+              "t": 1.25,
+              "w": 130
+            },
+            {
+              "t": 1.65,
+              "w": 105
+            },
+            {
+              "t": 2.05,
+              "w": 130
+            },
+            {
+              "t": 2.5333333333333323,
+              "w": 115
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s3-amygdala",
+          "path": "art/generated/alarm-dot.png",
+          "x": 622,
+          "y": 800,
+          "w": 73,
+          "motion": {
+            "role": "information",
+            "reason": "The highlighted alarm point pulses inside the illustrated brain."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 617,
+              "y": 819,
+              "w": 49
+            },
+            {
+              "t": 0.45,
+              "x": 620,
+              "y": 809,
+              "w": 66
+            },
+            {
+              "t": 0.85,
+              "x": 622,
+              "y": 800,
+              "w": 65
+            },
+            {
+              "t": 1.25,
+              "w": 86
+            },
+            {
+              "t": 1.65,
+              "w": 65
+            },
+            {
+              "t": 2.05,
+              "w": 86
+            },
+            {
+              "t": 2.5333333333333323,
+              "w": 76
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "s3-label",
+          "text": "amygdala",
+          "x": 680,
+          "y": 1180,
+          "w": 350,
+          "size": 73,
+          "color": "#a8644f"
+        }
+      ],
+      "portrait": {
+        "intent": "A close view of the same tufted face contains the brain and the highlighted amygdala instead of replacing the character.",
+        "background_ids": [
+          "s3-background"
+        ],
+        "regions": [
+          {
+            "id": "s3-prop-region",
+            "role": "prop",
+            "layer_ids": [
+              "s3-head",
+              "s3-brain"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the relevant prop and its full movement visible within the portrait stage."
+          },
+          {
+            "id": "s3-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s3-heading",
+              "s3-rays",
+              "s3-amygdala",
+              "s3-label"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adrenaline",
+      "start": 9.233333333333333,
+      "end": 11.966666666666667,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s4-background",
+          "path": "art/generated/paper.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s4-heading",
+          "text": "A signal, then adrenaline",
+          "x": 135,
+          "y": 235,
+          "w": 940,
+          "size": 90,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s4-hero-inside",
+          "path": "art/generated/hero-adrenal.png",
+          "x": 240,
+          "y": 310,
+          "w": 700
+        },
+        {
+          "type": "image",
+          "id": "s4-signal",
+          "path": "art/generated/signal-dot.png",
+          "x": 550,
+          "y": 555,
+          "w": 90,
+          "motion": {
+            "role": "information",
+            "reason": "The alarm signal travels from the brain down toward the adrenal glands."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 550,
+              "y": 555
+            },
+            {
+              "t": 0.6,
+              "x": 558,
+              "y": 695
+            },
+            {
+              "t": 1.3,
+              "x": 550,
+              "y": 867
+            },
+            {
+              "t": 2,
+              "x": 605,
+              "y": 947
+            },
+            {
+              "t": 2.7333333333333343,
+              "x": 628,
+              "y": 962
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s4-release",
+          "path": "art/generated/rays.png",
+          "x": 621,
+          "y": 912,
+          "w": 88,
+          "from": 1.45,
+          "motion": {
+            "role": "information",
+            "reason": "Small radiating marks show the adrenal release at the end of the signal."
+          },
+          "keys": [
+            {
+              "t": 1.45,
+              "w": 65
+            },
+            {
+              "t": 1.9,
+              "w": 94
+            },
+            {
+              "t": 2.25,
+              "w": 72
+            },
+            {
+              "t": 2.7333333333333343,
+              "w": 90
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "The whole hero remains visible as a signal moves from head to the adrenal glands on the kidneys.",
+        "background_ids": [
+          "s4-background"
+        ],
+        "regions": [
+          {
+            "id": "s4-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s4-hero-inside"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s4-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s4-heading",
+              "s4-signal",
+              "s4-release"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heart-beats",
+      "start": 11.966666666666667,
+      "end": 14.6,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s5-background",
+          "path": "art/generated/paper.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s5-heading",
+          "text": "Faster & harder",
+          "x": 140,
+          "y": 245,
+          "w": 930,
+          "size": 110,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s5-torso",
+          "path": "art/generated/torso-window.png",
+          "x": 180,
+          "y": 340,
+          "w": 780,
+          "keys": [
+            {
+              "t": 0,
+              "x": 220,
+              "y": 397,
+              "w": 700
+            },
+            {
+              "t": 0.6,
+              "x": 180,
+              "y": 340,
+              "w": 780
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s5-heart",
+          "path": "art/generated/heart.png",
+          "x": 355,
+          "y": 650,
+          "w": 430,
+          "motion": {
+            "role": "actor",
+            "reason": "The heart contracts and expands in the hero’s blue-shirted torso."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 377,
+              "y": 676,
+              "w": 386
+            },
+            {
+              "t": 0.28,
+              "x": 337.5,
+              "y": 629,
+              "w": 465
+            },
+            {
+              "t": 0.55,
+              "x": 355,
+              "y": 650,
+              "w": 430
+            },
+            {
+              "t": 1.05,
+              "x": 325,
+              "y": 614,
+              "w": 490
+            },
+            {
+              "t": 1.35,
+              "x": 355,
+              "y": 650,
+              "w": 430
+            },
+            {
+              "t": 1.83,
+              "x": 325,
+              "y": 614,
+              "w": 490
+            },
+            {
+              "t": 2.1,
+              "x": 355,
+              "y": 650,
+              "w": 430
+            },
+            {
+              "t": 2.633333333333333,
+              "x": 329,
+              "y": 619,
+              "w": 482
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "The camera moves into the familiar blue belly and its inset, with a large beating heart centred on the portrait stage.",
+        "background_ids": [
+          "s5-background"
+        ],
+        "regions": [
+          {
+            "id": "s5-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s5-torso",
+              "s5-heart"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s5-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s5-heading"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "blood-to-muscles",
+      "start": 14.6,
+      "end": 18.233333333333334,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s6-background",
+          "path": "art/generated/paper.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s6-heading",
+          "text": "Blood toward the muscles",
+          "x": 135,
+          "y": 235,
+          "w": 940,
+          "size": 91,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s6-hero-flow",
+          "path": "art/generated/hero-flow.png",
+          "x": 225,
+          "y": 360,
+          "w": 700
+        },
+        {
+          "type": "image",
+          "id": "s6-blood-left",
+          "path": "art/generated/blood-dot.png",
+          "x": 532.5,
+          "y": 872.5,
+          "w": 90,
+          "from": 0.08,
+          "to": 1.45,
+          "motion": {
+            "role": "information",
+            "reason": "A blood pulse travels from the heart toward the left arm."
+          },
+          "keys": [
+            {
+              "t": 0.08,
+              "x": 532.5,
+              "y": 872.5,
+              "alpha": 0.15
+            },
+            {
+              "t": 0.24,
+              "x": 513.5,
+              "y": 897.5,
+              "alpha": 1
+            },
+            {
+              "t": 1.1,
+              "x": 362.5,
+              "y": 1002.5,
+              "alpha": 1
+            },
+            {
+              "t": 1.4,
+              "x": 353.5,
+              "y": 1012.5,
+              "alpha": 0.15
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s6-blood-right",
+          "path": "art/generated/blood-dot.png",
+          "x": 532.5,
+          "y": 872.5,
+          "w": 90,
+          "from": 0.75,
+          "to": 2.45,
+          "motion": {
+            "role": "information",
+            "reason": "A second blood pulse travels toward the opposite arm."
+          },
+          "keys": [
+            {
+              "t": 0.75,
+              "x": 532.5,
+              "y": 872.5,
+              "alpha": 0.15
+            },
+            {
+              "t": 0.9,
+              "x": 552.5,
+              "y": 897.5,
+              "alpha": 1
+            },
+            {
+              "t": 2.05,
+              "x": 710.5,
+              "y": 1002.5,
+              "alpha": 1
+            },
+            {
+              "t": 2.4,
+              "x": 722.5,
+              "y": 1012.5,
+              "alpha": 0.15
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s6-blood-leg",
+          "path": "art/generated/blood-dot.png",
+          "x": 532.5,
+          "y": 882.5,
+          "w": 90,
+          "from": 1.45,
+          "motion": {
+            "role": "information",
+            "reason": "A blood pulse descends toward the leg muscles."
+          },
+          "keys": [
+            {
+              "t": 1.45,
+              "x": 532.5,
+              "y": 882.5,
+              "alpha": 0.15
+            },
+            {
+              "t": 1.65,
+              "x": 515.5,
+              "y": 916.5,
+              "alpha": 1
+            },
+            {
+              "t": 2.8,
+              "x": 457.5,
+              "y": 1222.5,
+              "alpha": 1
+            },
+            {
+              "t": 3.6333333333333346,
+              "x": 452.5,
+              "y": 1302.5,
+              "alpha": 0.25
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "The vascular paths and moving pulses are drawn on the hero, continuing toward arms and legs rather than a disconnected chart.",
+        "background_ids": [
+          "s6-background"
+        ],
+        "regions": [
+          {
+            "id": "s6-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s6-hero-flow"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s6-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s6-heading",
+              "s6-blood-left",
+              "s6-blood-right",
+              "s6-blood-leg"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "breath-and-hands",
+      "start": 18.233333333333334,
+      "end": 22.033333333333335,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s7-background",
+          "path": "art/generated/paper.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s7-heading",
+          "text": "Breath & trembling",
+          "x": 135,
+          "y": 235,
+          "w": 940,
+          "size": 102,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s7-arm",
+          "path": "art/generated/shake-arm.png",
+          "x": 342.5,
+          "y": 925,
+          "w": 173.33,
+          "motion": {
+            "role": "actor",
+            "reason": "The free hand trembles slightly while the shoulder stays tucked behind the torso."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 342.5,
+              "y": 925
+            },
+            {
+              "t": 0.35,
+              "x": 352,
+              "y": 929
+            },
+            {
+              "t": 0.7,
+              "x": 333,
+              "y": 921
+            },
+            {
+              "t": 1.05,
+              "x": 352,
+              "y": 929
+            },
+            {
+              "t": 1.4,
+              "x": 333,
+              "y": 921
+            },
+            {
+              "t": 1.75,
+              "x": 352,
+              "y": 929
+            },
+            {
+              "t": 2.1,
+              "x": 333,
+              "y": 921
+            },
+            {
+              "t": 2.45,
+              "x": 352,
+              "y": 929
+            },
+            {
+              "t": 2.8,
+              "x": 333,
+              "y": 921
+            },
+            {
+              "t": 3.15,
+              "x": 350,
+              "y": 929
+            },
+            {
+              "t": 3.8000000000000007,
+              "x": 342.5,
+              "y": 925
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s7-hero",
+          "path": "art/generated/hero-shake.png",
+          "x": 245,
+          "y": 470,
+          "w": 650
+        },
+        {
+          "type": "image",
+          "id": "s7-breath",
+          "path": "art/generated/breath-lines.png",
+          "x": 730,
+          "y": 860,
+          "w": 150,
+          "motion": {
+            "role": "information",
+            "reason": "The breathing arcs expand and settle beside the chest."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "w": 135
+            },
+            {
+              "t": 0.55,
+              "w": 160
+            },
+            {
+              "t": 1.1,
+              "w": 135
+            },
+            {
+              "t": 1.65,
+              "w": 160
+            },
+            {
+              "t": 2.2,
+              "w": 135
+            },
+            {
+              "t": 2.75,
+              "w": 160
+            },
+            {
+              "t": 3.3,
+              "w": 135
+            },
+            {
+              "t": 3.8000000000000007,
+              "w": 150
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s7-shake",
+          "path": "art/generated/shake-marks.png",
+          "x": 287,
+          "y": 1085,
+          "w": 135,
+          "motion": {
+            "role": "information",
+            "reason": "Small lines reinforce the visible trembling of the free hand."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 287
+            },
+            {
+              "t": 0.35,
+              "x": 293
+            },
+            {
+              "t": 0.7,
+              "x": 283
+            },
+            {
+              "t": 1.05,
+              "x": 293
+            },
+            {
+              "t": 1.4,
+              "x": 283
+            },
+            {
+              "t": 1.75,
+              "x": 293
+            },
+            {
+              "t": 2.1,
+              "x": 283
+            },
+            {
+              "t": 2.45,
+              "x": 293
+            },
+            {
+              "t": 2.8,
+              "x": 283
+            },
+            {
+              "t": 3.15,
+              "x": 293
+            },
+            {
+              "t": 3.8000000000000007,
+              "x": 287
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "The hero fills the portrait while one actual arm trembles and breathing marks appear next to the chest.",
+        "background_ids": [
+          "s7-background"
+        ],
+        "regions": [
+          {
+            "id": "s7-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s7-arm",
+              "s7-hero"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s7-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s7-heading",
+              "s7-breath",
+              "s7-shake"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-reveal",
+      "start": 22.033333333333335,
+      "end": 24.1,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s8-background",
+          "path": "art/generated/room.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s8-heading",
+          "text": "Only a book.",
+          "x": 150,
+          "y": 250,
+          "w": 900,
+          "size": 112,
+          "color": "#a8644f"
+        },
+        {
+          "type": "image",
+          "id": "s8-book",
+          "path": "art/generated/book-flat.png",
+          "x": 755,
+          "y": 1470,
+          "w": 300,
+          "motion": {
+            "role": "prop",
+            "reason": "The same book makes a small final bounce before lying still."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "y": 1456,
+              "angle": -0.035
+            },
+            {
+              "t": 0.35,
+              "y": 1471,
+              "angle": 0.012
+            },
+            {
+              "t": 0.7,
+              "y": 1468,
+              "angle": 0
+            },
+            {
+              "t": 1.05,
+              "y": 1470,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "id": "s8-hero",
+          "path": "art/generated/hero-look.png",
+          "x": 200,
+          "y": 630,
+          "w": 600
+        }
+      ],
+      "portrait": {
+        "intent": "The shot returns to the same shelf and floor so the character can see the fallen book that caused the scare.",
+        "background_ids": [
+          "s8-background"
+        ],
+        "regions": [
+          {
+            "id": "s8-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s8-hero"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s8-prop-region",
+            "role": "prop",
+            "layer_ids": [
+              "s8-book"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the relevant prop and its full movement visible within the portrait stage."
+          },
+          {
+            "id": "s8-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s8-heading"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "safe-and-slowing",
+      "start": 24.1,
+      "end": 29.4,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s9-background",
+          "path": "art/generated/room.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s9-heading",
+          "text": "Safe.",
+          "x": 145,
+          "y": 250,
+          "w": 900,
+          "size": 118,
+          "color": "#6c8a72"
+        },
+        {
+          "type": "image",
+          "id": "s9-book",
+          "path": "art/generated/book-flat.png",
+          "x": 755,
+          "y": 1470,
+          "w": 300
+        },
+        {
+          "type": "image",
+          "id": "s9-hero",
+          "path": "art/generated/hero-relief.png",
+          "x": 225,
+          "y": 590,
+          "w": 620
+        },
+        {
+          "type": "image",
+          "id": "s9-heart",
+          "path": "art/generated/little-heart.png",
+          "x": 795,
+          "y": 880,
+          "w": 100,
+          "motion": {
+            "role": "information",
+            "reason": "The heart pulses progressively more gently as the hero relaxes."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "x": 795,
+              "y": 880,
+              "w": 100
+            },
+            {
+              "t": 0.3,
+              "x": 788,
+              "y": 873,
+              "w": 114
+            },
+            {
+              "t": 0.65,
+              "x": 795,
+              "y": 880,
+              "w": 100
+            },
+            {
+              "t": 1.45,
+              "x": 790,
+              "y": 875,
+              "w": 110
+            },
+            {
+              "t": 1.85,
+              "x": 795,
+              "y": 880,
+              "w": 100
+            },
+            {
+              "t": 2.9,
+              "x": 791,
+              "y": 876,
+              "w": 108
+            },
+            {
+              "t": 3.35,
+              "x": 795,
+              "y": 880,
+              "w": 100
+            },
+            {
+              "t": 4.5,
+              "x": 792,
+              "y": 877,
+              "w": 106
+            },
+            {
+              "t": 5.299999999999997,
+              "x": 795,
+              "y": 880,
+              "w": 100
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "Back in the nook the hero relaxes, his hand remains on his chest, and a slowing heart is visible above the fallen book.",
+        "background_ids": [
+          "s9-background"
+        ],
+        "regions": [
+          {
+            "id": "s9-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s9-hero"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s9-prop-region",
+            "role": "prop",
+            "layer_ids": [
+              "s9-book"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the relevant prop and its full movement visible within the portrait stage."
+          },
+          {
+            "id": "s9-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s9-heading",
+              "s9-heart"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sleep-teaser",
+      "start": 29.4,
+      "end": 35.933333,
+      "layers": [
+        {
+          "type": "image",
+          "id": "s10-background",
+          "path": "art/generated/bedroom.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280
+        },
+        {
+          "type": "text",
+          "id": "s10-teaser",
+          "text": "Next: What happens inside you when you don't sleep?",
+          "x": 135,
+          "y": 230,
+          "w": 940,
+          "size": 130,
+          "color": "#3d4038"
+        },
+        {
+          "type": "image",
+          "id": "s10-moon",
+          "path": "art/generated/moon.png",
+          "x": 845,
+          "y": 610,
+          "w": 150
+        },
+        {
+          "type": "image",
+          "id": "s10-bed",
+          "path": "art/generated/bed-base.png",
+          "x": 150,
+          "y": 850,
+          "w": 900
+        },
+        {
+          "type": "image",
+          "id": "s10-quilt",
+          "path": "art/generated/quilt.png",
+          "x": 420,
+          "y": 1190,
+          "w": 500,
+          "motion": {
+            "role": "actor",
+            "reason": "The quilt lifts and settles with the awake hero’s quiet breathing."
+          },
+          "keys": [
+            {
+              "t": 0,
+              "y": 1190
+            },
+            {
+              "t": 1.1,
+              "y": 1180
+            },
+            {
+              "t": 2.2,
+              "y": 1190
+            },
+            {
+              "t": 3.3,
+              "y": 1180
+            },
+            {
+              "t": 4.4,
+              "y": 1190
+            },
+            {
+              "t": 5.5,
+              "y": 1182
+            },
+            {
+              "t": 6.533332999999999,
+              "y": 1190
+            }
+          ]
+        }
+      ],
+      "portrait": {
+        "intent": "A new bedtime view holds the entire exact next-episode question in the upper safe stage through the final frame.",
+        "background_ids": [
+          "s10-background"
+        ],
+        "regions": [
+          {
+            "id": "s10-actor-region",
+            "role": "actor",
+            "layer_ids": [
+              "s10-quilt"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the recognisable blue-bellied hero and the complete action visible above captions."
+          },
+          {
+            "id": "s10-prop-region",
+            "role": "prop",
+            "layer_ids": [
+              "s10-moon",
+              "s10-bed"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the relevant prop and its full movement visible within the portrait stage."
+          },
+          {
+            "id": "s10-information-region",
+            "role": "information",
+            "layer_ids": [
+              "s10-teaser"
+            ],
+            "region": {
+              "x": 80,
+              "y": 185,
+              "w": 1040,
+              "h": 1480
+            },
+            "intent": "Keep the story-specific heading and signal marks readable above the caption band."
+          }
+        ]
+      }
+    }
+  ],
+  "sfx": [],
+  "reference_review": {
+    "author_id": "arena-production-agent",
+    "capability": {
+      "mode": "limited",
+      "environment": "Local Linux, Node canvas, FFmpeg and PocketSphinx; no independent reviewer or human audio playback was available to the author.",
+      "limitations": [
+        {
+          "capability": "Independent original-speed audiovisual comparison and listening",
+          "observed": "The author inspected the approved style board and portrait still, but did not independently play and hear the full reference clips or the completed mix.",
+          "impact": "B2 sample equivalence, sound acceptance, phone review and user acceptance remain pending."
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "working_note": "The user explicitly waived a separate 20-second opening approval preview; no approval is implied."
+  }
+}

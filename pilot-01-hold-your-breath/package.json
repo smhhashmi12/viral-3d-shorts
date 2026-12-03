@@ -1,0 +1,46 @@
+{
+  "name": "pilot-01-hold-your-breath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 38-second procedural 3D science Short built with Remotion and Three.js.",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.ts --host 0.0.0.0",
+    "dev:web": "vite --host 0.0.0.0",
+    "build:web": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "audio": "python3 scripts/build_audio.py",
+    "compositions": "node scripts/with-chromium.mjs compositions src/index.ts",
+    "still": "node scripts/with-chromium.mjs still src/index.ts HoldYourBreath out/poster.png --frame=0",
+    "render:frames": "node scripts/with-chromium.mjs render src/index.ts HoldYourBreath out/frames --frames=0,114,240,360,540,696,885,1035,1104 --image-format=png",
+    "render": "node scripts/with-chromium.mjs render src/index.ts HoldYourBreath out/pilot-01-hold-your-breath.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k --concurrency=1",
+    "render:draft": "node scripts/with-chromium.mjs render src/index.ts HoldYourBreath out/draft.mp4 --codec=h264 --crf=23 --scale=0.5 --concurrency=1",
+    "qa": "python3 scripts/qa.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "@fontsource-variable/space-grotesk": "^5.2.8",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/media": "4.0.548",
+    "@remotion/player": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.548",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.548",
+    "@sparticuz/chromium": "^158.0.0",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.183.1",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

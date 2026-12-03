@@ -1,0 +1,65 @@
+{
+  "title": "What happens inside your body when you hold your breath?",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSeconds": 40,
+  "voice": [
+    {
+      "id": "hook",
+      "file": "01-hook.mp3",
+      "start": 0.05,
+      "duration": 2.9,
+      "text": "Hold your breath... and THIS happens inside you."
+    },
+    {
+      "id": "chemistry",
+      "file": "02-oxygen-co2.mp3",
+      "start": 3.2,
+      "duration": 6.6,
+      "text": "At first, nothing feels different. But your cells keep using oxygen, while carbon dioxide builds up in your blood."
+    },
+    {
+      "id": "brain",
+      "file": "03-brain-signal.mp3",
+      "start": 10.2,
+      "duration": 5.8,
+      "text": "Sensors detect the changing chemistry, and your brainstem sends one urgent message: breathe now."
+    },
+    {
+      "id": "trigger",
+      "file": "04-co2-trigger.mp3",
+      "start": 16.2,
+      "duration": 4.6,
+      "text": "And rising carbon dioxide is the main early trigger — the alarm that says breathe now."
+    },
+    {
+      "id": "diaphragm",
+      "file": "05-diaphragm.mp3",
+      "start": 21.2,
+      "duration": 6.4,
+      "text": "Keep holding, and your diaphragm may begin contracting on its own, trying to pull in air."
+    },
+    {
+      "id": "protection",
+      "file": "06-protection.mp3",
+      "start": 28.2,
+      "duration": 3.2,
+      "text": "That urge has a job — it protects your air supply."
+    },
+    {
+      "id": "safety",
+      "file": "06-safety.mp3",
+      "start": 32.6,
+      "duration": 2.25,
+      "text": "Never practice breath-holding in water."
+    },
+    {
+      "id": "next",
+      "file": "07-next-hook.mp3",
+      "start": 36.7,
+      "duration": 1.8,
+      "text": "Next: your racing heart."
+    }
+  ]
+}

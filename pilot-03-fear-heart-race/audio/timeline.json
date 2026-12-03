@@ -1,0 +1,683 @@
+{
+  "duration": 35.933333,
+  "fps": 30,
+  "sample_rate": 48000,
+  "voice": "voice-01, Voice Sample 1 selected for Pilot 02",
+  "narration_rate": "original; quiet padding removed, individual levels matched",
+  "alignment": "PocketSphinx forced alignment against the exact script; human listening and sync review required",
+  "clips": [
+    {
+      "id": 1,
+      "source": "01-hook.mp3",
+      "start": 0.12,
+      "end": 3.74,
+      "source_trim_start": 0.13,
+      "gain_db": -0.75
+    },
+    {
+      "id": 2,
+      "source": "02-crash.mp3",
+      "start": 4.04,
+      "end": 6.36,
+      "source_trim_start": 0.12,
+      "gain_db": 14.14
+    },
+    {
+      "id": 3,
+      "source": "03-amygdala.mp3",
+      "start": 6.71,
+      "end": 8.91,
+      "source_trim_start": 0.2,
+      "gain_db": 12.26
+    },
+    {
+      "id": 4,
+      "source": "04-adrenaline.mp3",
+      "start": 9.23,
+      "end": 11.64,
+      "source_trim_start": 0.13,
+      "gain_db": 13.92
+    },
+    {
+      "id": 5,
+      "source": "05-heart.mp3",
+      "start": 11.98,
+      "end": 14.29,
+      "source_trim_start": 0.24,
+      "gain_db": 13.92
+    },
+    {
+      "id": 6,
+      "source": "06-blood.mp3",
+      "start": 14.59,
+      "end": 17.9,
+      "source_trim_start": 0.09,
+      "gain_db": -0.68
+    },
+    {
+      "id": 7,
+      "source": "07-breath.mp3",
+      "start": 18.22,
+      "end": 21.64,
+      "source_trim_start": 0.13,
+      "gain_db": -1.19
+    },
+    {
+      "id": 8,
+      "source": "08-book.mp3",
+      "start": 22.02,
+      "end": 23.71,
+      "source_trim_start": 0.17,
+      "gain_db": 13.95
+    },
+    {
+      "id": 9,
+      "source": "09-relief.mp3",
+      "start": 24.09,
+      "end": 28.85,
+      "source_trim_start": 0.11,
+      "gain_db": -0.56
+    },
+    {
+      "id": 10,
+      "source": "10-next.mp3",
+      "start": 29.4,
+      "end": 32.87,
+      "source_trim_start": 0.12,
+      "gain_db": -0.69
+    }
+  ],
+  "words": [
+    {
+      "word": "scared",
+      "start": 0.14,
+      "end": 0.9,
+      "clip": 1
+    },
+    {
+      "word": "your",
+      "start": 1.36,
+      "end": 1.55,
+      "clip": 1
+    },
+    {
+      "word": "heart",
+      "start": 1.55,
+      "end": 1.92,
+      "clip": 1
+    },
+    {
+      "word": "is",
+      "start": 1.92,
+      "end": 2.11,
+      "clip": 1
+    },
+    {
+      "word": "already",
+      "start": 2.11,
+      "end": 2.5,
+      "clip": 1
+    },
+    {
+      "word": "racing",
+      "start": 2.5,
+      "end": 3.0,
+      "clip": 1
+    },
+    {
+      "word": "here's",
+      "start": 3.0,
+      "end": 3.25,
+      "clip": 1
+    },
+    {
+      "word": "why",
+      "start": 3.25,
+      "end": 3.7,
+      "clip": 1
+    },
+    {
+      "word": "a",
+      "start": 4.04,
+      "end": 4.11,
+      "clip": 2
+    },
+    {
+      "word": "sudden",
+      "start": 4.11,
+      "end": 4.51,
+      "clip": 2
+    },
+    {
+      "word": "crash",
+      "start": 4.51,
+      "end": 5.1,
+      "clip": 2
+    },
+    {
+      "word": "he",
+      "start": 5.57,
+      "end": 5.69,
+      "clip": 2
+    },
+    {
+      "word": "freezes",
+      "start": 5.69,
+      "end": 6.36,
+      "clip": 2
+    },
+    {
+      "word": "his",
+      "start": 6.71,
+      "end": 6.89,
+      "clip": 3
+    },
+    {
+      "word": "brain's",
+      "start": 6.89,
+      "end": 7.32,
+      "clip": 3
+    },
+    {
+      "word": "amygdala",
+      "start": 7.32,
+      "end": 7.87,
+      "clip": 3
+    },
+    {
+      "word": "sounds",
+      "start": 7.87,
+      "end": 8.33,
+      "clip": 3
+    },
+    {
+      "word": "the",
+      "start": 8.33,
+      "end": 8.47,
+      "clip": 3
+    },
+    {
+      "word": "alarm",
+      "start": 8.47,
+      "end": 9.11,
+      "clip": 3
+    },
+    {
+      "word": "that",
+      "start": 9.23,
+      "end": 9.49,
+      "clip": 4
+    },
+    {
+      "word": "signal",
+      "start": 9.49,
+      "end": 9.94,
+      "clip": 4
+    },
+    {
+      "word": "helps",
+      "start": 9.94,
+      "end": 10.2,
+      "clip": 4
+    },
+    {
+      "word": "trigger",
+      "start": 10.2,
+      "end": 10.54,
+      "clip": 4
+    },
+    {
+      "word": "the",
+      "start": 10.54,
+      "end": 10.66,
+      "clip": 4
+    },
+    {
+      "word": "release",
+      "start": 10.66,
+      "end": 11.09,
+      "clip": 4
+    },
+    {
+      "word": "of",
+      "start": 11.09,
+      "end": 11.18,
+      "clip": 4
+    },
+    {
+      "word": "adrenaline",
+      "start": 11.18,
+      "end": 11.76,
+      "clip": 4
+    },
+    {
+      "word": "now",
+      "start": 11.98,
+      "end": 12.33,
+      "clip": 5
+    },
+    {
+      "word": "his",
+      "start": 12.33,
+      "end": 12.54,
+      "clip": 5
+    },
+    {
+      "word": "heart",
+      "start": 12.54,
+      "end": 12.76,
+      "clip": 5
+    },
+    {
+      "word": "beats",
+      "start": 12.76,
+      "end": 13.02,
+      "clip": 5
+    },
+    {
+      "word": "faster",
+      "start": 13.02,
+      "end": 13.6,
+      "clip": 5
+    },
+    {
+      "word": "and",
+      "start": 13.74,
+      "end": 13.91,
+      "clip": 5
+    },
+    {
+      "word": "harder",
+      "start": 13.91,
+      "end": 14.38,
+      "clip": 5
+    },
+    {
+      "word": "more",
+      "start": 14.6,
+      "end": 14.84,
+      "clip": 6
+    },
+    {
+      "word": "blood",
+      "start": 14.84,
+      "end": 15.14,
+      "clip": 6
+    },
+    {
+      "word": "is",
+      "start": 15.14,
+      "end": 15.24,
+      "clip": 6
+    },
+    {
+      "word": "sent",
+      "start": 15.24,
+      "end": 15.55,
+      "clip": 6
+    },
+    {
+      "word": "toward",
+      "start": 15.55,
+      "end": 15.81,
+      "clip": 6
+    },
+    {
+      "word": "his",
+      "start": 15.81,
+      "end": 15.97,
+      "clip": 6
+    },
+    {
+      "word": "muscles",
+      "start": 15.97,
+      "end": 16.46,
+      "clip": 6
+    },
+    {
+      "word": "ready",
+      "start": 16.99,
+      "end": 17.25,
+      "clip": 6
+    },
+    {
+      "word": "for",
+      "start": 17.25,
+      "end": 17.41,
+      "clip": 6
+    },
+    {
+      "word": "action",
+      "start": 17.41,
+      "end": 17.85,
+      "clip": 6
+    },
+    {
+      "word": "his",
+      "start": 18.23,
+      "end": 18.39,
+      "clip": 7
+    },
+    {
+      "word": "breathing",
+      "start": 18.39,
+      "end": 18.8,
+      "clip": 7
+    },
+    {
+      "word": "quickens",
+      "start": 18.8,
+      "end": 19.39,
+      "clip": 7
+    },
+    {
+      "word": "his",
+      "start": 19.88,
+      "end": 20.04,
+      "clip": 7
+    },
+    {
+      "word": "hands",
+      "start": 20.04,
+      "end": 20.4,
+      "clip": 7
+    },
+    {
+      "word": "might",
+      "start": 20.4,
+      "end": 20.65,
+      "clip": 7
+    },
+    {
+      "word": "shake",
+      "start": 20.65,
+      "end": 21.26,
+      "clip": 7
+    },
+    {
+      "word": "too",
+      "start": 21.26,
+      "end": 21.6,
+      "clip": 7
+    },
+    {
+      "word": "but",
+      "start": 22.02,
+      "end": 22.19,
+      "clip": 8
+    },
+    {
+      "word": "wait",
+      "start": 22.19,
+      "end": 22.6,
+      "clip": 8
+    },
+    {
+      "word": "it's",
+      "start": 22.6,
+      "end": 22.76,
+      "clip": 8
+    },
+    {
+      "word": "only",
+      "start": 22.76,
+      "end": 23.07,
+      "clip": 8
+    },
+    {
+      "word": "a",
+      "start": 23.07,
+      "end": 23.12,
+      "clip": 8
+    },
+    {
+      "word": "book",
+      "start": 23.12,
+      "end": 23.38,
+      "clip": 8
+    },
+    {
+      "word": "falling",
+      "start": 23.38,
+      "end": 23.87,
+      "clip": 8
+    },
+    {
+      "word": "he's",
+      "start": 24.1,
+      "end": 24.28,
+      "clip": 9
+    },
+    {
+      "word": "safe",
+      "start": 24.28,
+      "end": 24.81,
+      "clip": 9
+    },
+    {
+      "word": "the",
+      "start": 25.22,
+      "end": 25.39,
+      "clip": 9
+    },
+    {
+      "word": "alarm",
+      "start": 25.39,
+      "end": 25.79,
+      "clip": 9
+    },
+    {
+      "word": "eases",
+      "start": 25.79,
+      "end": 26.33,
+      "clip": 9
+    },
+    {
+      "word": "and",
+      "start": 26.79,
+      "end": 26.96,
+      "clip": 9
+    },
+    {
+      "word": "his",
+      "start": 26.96,
+      "end": 27.14,
+      "clip": 9
+    },
+    {
+      "word": "heart",
+      "start": 27.14,
+      "end": 27.75,
+      "clip": 9
+    },
+    {
+      "word": "gradually",
+      "start": 27.75,
+      "end": 28.23,
+      "clip": 9
+    },
+    {
+      "word": "slows",
+      "start": 28.23,
+      "end": 28.79,
+      "clip": 9
+    },
+    {
+      "word": "next",
+      "start": 29.42,
+      "end": 30.02,
+      "clip": 10
+    },
+    {
+      "word": "what",
+      "start": 30.51,
+      "end": 30.69,
+      "clip": 10
+    },
+    {
+      "word": "happens",
+      "start": 30.69,
+      "end": 31.12,
+      "clip": 10
+    },
+    {
+      "word": "inside",
+      "start": 31.12,
+      "end": 31.56,
+      "clip": 10
+    },
+    {
+      "word": "you",
+      "start": 31.56,
+      "end": 31.75,
+      "clip": 10
+    },
+    {
+      "word": "when",
+      "start": 31.75,
+      "end": 31.9,
+      "clip": 10
+    },
+    {
+      "word": "you",
+      "start": 31.9,
+      "end": 32.03,
+      "clip": 10
+    },
+    {
+      "word": "don't",
+      "start": 32.03,
+      "end": 32.32,
+      "clip": 10
+    },
+    {
+      "word": "sleep",
+      "start": 32.32,
+      "end": 32.98,
+      "clip": 10
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.12,
+      "end": 1.02,
+      "text": "Scared?"
+    },
+    {
+      "start": 1.31,
+      "end": 2.95,
+      "text": "Your heart is already racing"
+    },
+    {
+      "start": 2.95,
+      "end": 3.82,
+      "text": "\u2014 here's why."
+    },
+    {
+      "start": 4.04,
+      "end": 5.22,
+      "text": "A sudden crash."
+    },
+    {
+      "start": 5.52,
+      "end": 6.48,
+      "text": "He freezes."
+    },
+    {
+      "start": 6.71,
+      "end": 7.82,
+      "text": "His brain's amygdala"
+    },
+    {
+      "start": 7.82,
+      "end": 9.23,
+      "text": "sounds the alarm."
+    },
+    {
+      "start": 9.23,
+      "end": 10.49,
+      "text": "That signal helps trigger"
+    },
+    {
+      "start": 10.49,
+      "end": 11.88,
+      "text": "the release of adrenaline."
+    },
+    {
+      "start": 11.98,
+      "end": 12.97,
+      "text": "Now his heart beats"
+    },
+    {
+      "start": 12.97,
+      "end": 14.5,
+      "text": "faster and harder."
+    },
+    {
+      "start": 14.59,
+      "end": 15.5,
+      "text": "More blood is sent"
+    },
+    {
+      "start": 15.5,
+      "end": 16.58,
+      "text": "toward his muscles,"
+    },
+    {
+      "start": 16.94,
+      "end": 17.97,
+      "text": "ready for action."
+    },
+    {
+      "start": 18.22,
+      "end": 19.51,
+      "text": "His breathing quickens."
+    },
+    {
+      "start": 19.83,
+      "end": 21.72,
+      "text": "His hands might shake, too."
+    },
+    {
+      "start": 22.02,
+      "end": 22.55,
+      "text": "But wait \u2014"
+    },
+    {
+      "start": 22.55,
+      "end": 23.99,
+      "text": "it's only a book falling."
+    },
+    {
+      "start": 24.09,
+      "end": 24.93,
+      "text": "He's safe."
+    },
+    {
+      "start": 25.17,
+      "end": 26.45,
+      "text": "The alarm eases,"
+    },
+    {
+      "start": 26.74,
+      "end": 28.91,
+      "text": "and his heart gradually slows"
+    },
+    {
+      "start": 29.4,
+      "end": 30.14,
+      "text": "Next:"
+    },
+    {
+      "start": 30.46,
+      "end": 31.7,
+      "text": "What happens inside you"
+    },
+    {
+      "start": 31.7,
+      "end": 33.1,
+      "text": "when you don't sleep?"
+    }
+  ],
+  "sound": "Original procedural plucked bed, book thud/rustle, breath impression, alarm accent, heart beats and soft resolve."
+}
