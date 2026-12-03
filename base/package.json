@@ -11,7 +11,7 @@
     "smoke:skill": "node scripts/with-chromium.mjs render src/index.ts MotionSmoke out/motion-smoke-10s-540x960.mp4 --codec=h264 --crf=22 --scale=0.5 --concurrency=1",
     "smoke:render": "node scripts/with-chromium.mjs render src/index.ts PainterlySmoke out/painterly-smoke.mp4 --codec=h264 --crf=22 --scale=0.5 --concurrency=1",
     "pilot4:still": "node scripts/with-chromium.mjs still src/index.ts Pilot04Sleep out/pilot-04/still.png --frame=0",
-    "pilot4:stills": "node scripts/with-chromium.mjs render src/index.ts Pilot04Sleep out/pilot-04/storyboard --frames=60,160,280,340,430,530,610,700,850,1000 --image-format=png --scale=0.25 --concurrency=1",
+    "pilot4:stills": "node scripts/with-chromium.mjs render src/index.ts Pilot04Sleep out/pilot-04/storyboard --frames=60,200,300,360,470,620,750,850,1030,1155 --image-format=png --scale=0.25 --concurrency=1",
     "pilot4:draft": "node scripts/with-chromium.mjs render src/index.ts Pilot04Sleep out/pilot-04/draft.mp4 --codec=h264 --crf=23 --scale=0.5 --concurrency=1",
     "pilot4:render": "node scripts/with-chromium.mjs render src/index.ts Pilot04Sleep out/pilot-04/pilot-04-sleep.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k --concurrency=1",
     "stills": "node tools/render-stills.mjs",

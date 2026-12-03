@@ -2,35 +2,26 @@
 
 This is the single new Pilot 4 project. It is **not final, not uploaded, and not ready for release**. Pilot 1–3 are unchanged.
 
-## Current checkpoint
+## Current voice-first status
 
-- `SCRIPT.md`: four research sources; narration v2 locked before its selected-voice take; 110 words.
-- `voice/voiceover-source.mp3`: selected session voice's original 51.38-second speech output.
-- `voice/voiceover.mp3`: pitch-preserving Rubber Band `tempo=1.5` derivative, 34.27 seconds. That yields **3.21 words/second**, below the nominal 3.7 target but inside the 30–45-second duration. This processing was needed because the natural generated take ran 51.38 seconds. The original remains so the speed change is explicit and reversible. Human listening approval remains outstanding.
-- `words.json`: automatic PocketSphinx forced alignment against the processed audio and the locked narration; 110 per-word entries at 30 fps. Automatic estimates still need listening/sync review.
-- `storyboard/`: 10 stills at 270 × 480 (quarter-scale) for the key story beats.
-- `review/critic-round-1.md`: first verdict was No, with numeric framing/night-grade corrections.
-- `review/critic-round-2.md`: fresh post-fix verdict Yes for storyboards only. This approves proceeding to draft; it does not approve the film's science, motion, audio, final picture, or publishing.
-- `src/Pilot04Sleep.tsx`: thin Pilot 4 entry point. The composition implementation is `base/src/pilot4/Pilot04Sleep.tsx` and is registered in the base Remotion root.
-- **Draft:** storyboard gate passed, then a full-length 0.5-scale / 30 fps / 1029-frame render was attempted twice. The first hit the foreground command timeout at 237 frames after 20 minutes (Remotion ETA about 64 minutes remaining); the managed retry stopped at frame 50 with a packaged-Chromium `target-closed` browser crash (Remotion ETA about 1 h 58 m). No complete Pilot 4 draft exists. Details and exact error are in `base/RENDER-ROUTE.md`.
-- **Final render:** not started. Per the packaged-Chromium guardrail, no more renders will be attempted after the browser crash. The user must approve a safe render route first.
+- `SCRIPT.md`: v3, **145 words**, four research sources, locked before narration generation.
+- `voice/voiceover-source.mp3`: freshly generated with the historical Voice Sample 1, exact voice ID **`voice-01`**; native duration **57.94 seconds**.
+- `voice/voiceover.mp3`: the same ID 01 recording processed pitch-preservingly at **1.48×** to meet the 30–45-second brief. Duration **39.11 seconds**, **3.707 words/second**. The new audition voices (IDs 02 and 03) are not used in this v3 narration. Human listening/approval is still outstanding.
+- `words.json`: 145 PocketSphinx forced-aligned word cues for the processed ID 01 recording at 30 fps. `glitchy` required the approximate dictionary proxy `itchy`; review its timing by listening before picture timing is approved.
+- `src/Pilot04Sleep.tsx`: thin Pilot 4 entry point. Composition implementation and updated 1174-frame beat map are in `base/src/pilot4/Pilot04Sleep.tsx`.
 
-## Build and review
+## Render/review status — blocked by the existing Chromium stop condition
 
-From `base/`:
-
-```bash
-npm ci
-npm run typecheck
-npm run pilot4:stills
-npm run pilot4:draft
-```
-
-The storyboard stills and the bounded-motion base smoke are render evidence, not the final video. No music, effects, or mix have been added; sound is intentionally deferred until picture lock. Final 1080 × 1920 rendering and every upload are explicitly on hold.
+- The ten existing storyboard stills and `review/critic-round-2.md` belong to the **superseded 110-word v2** script. They do not review v3 and are not approval for the new audio/timeline.
+- Two previous Pilot 4 draft attempts failed before completing; the second packaged-Chromium run emitted `The browser crashed while rendering frame 50, retrying 1 more times. Learn more about this error under https://www.remotion.dev/docs/target-closed`. A concurrent smoke rerender crashed at frame 97 with the same target-closed error. Per the render-failure instruction, no more Remotion/Chromium renders were started in this turn.
+- There is **no current v3 storyboard pass, no completed Pilot 4 draft, and no final render**. Existing lower-resolution smoke/draft measurements describe the older code and are not valid estimates for v3.
+- The full 1080 × 1920 render remains on hold until the user agrees on the route. Lambda is npm-available but cannot be provisioned in this sandbox: no AWS CLI/configuration/credentials are present. No credentials were requested or invented.
 
 ## Remaining work
 
-1. Wait for the 0.5-scale draft, inspect it at normal speed, and run frame QA.
-2. Human-listen to the voice, correct any word timing errors, and approve the audio rate/voice.
-3. Add sound only after picture lock; mix toward −14 LUFS and run loudness, true-peak, frame, caption, and encode QA.
-4. Select a final render route with the user. Remotion Lambda is npm-available, but this sandbox has no AWS CLI/configuration/credentials; Lambda provisioning was not attempted. Local 540 × 960 final is the alternative. No 1080 × 1920 render or upload has been performed.
+1. Resolve the render route / packaged-Chromium failure before rendering new stills.
+2. Render 10 v3 storyboard stills, obtain a fresh critic decision, fix any numeric issues, and rerender before proceeding.
+3. Complete the 0.5-scale v3 draft and report its measured time per frame; run motion/caption/frame QA.
+4. Human-listen to the voice and verify the forced alignment, including `glitchy`.
+5. Add sound only after picture lock, target −14 LUFS, and run loudness, true-peak, frame, caption, and encode QA.
+6. Obtain explicit final-route approval before any final render. Do not upload.

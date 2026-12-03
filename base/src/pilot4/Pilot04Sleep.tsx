@@ -8,16 +8,16 @@ import wordsData from '../../../pilot-04-sleep/words.json';
 type SceneId='hook'|'attention'|'pressure'|'adenosine'|'clock'|'lapses'|'immune'|'stumble'|'routine'|'outro';
 type Scene={id:SceneId;from:number;to:number;set:'room'|'outdoors'|'town';mood:'sleepy'|'worried'|'thinking'|'shocked'|'neutral';x:number;cameraZ:number};
 const SCENES:Scene[]=[
-  {id:'hook',from:0,to:115,set:'room',mood:'sleepy',x:-0.4,cameraZ:24},
-  {id:'attention',from:115,to:250,set:'outdoors',mood:'worried',x:-0.7,cameraZ:23},
-  {id:'pressure',from:250,to:306,set:'room',mood:'thinking',x:-1,cameraZ:22},
-  {id:'adenosine',from:306,to:385,set:'town',mood:'thinking',x:-1,cameraZ:22},
-  {id:'clock',from:385,to:475,set:'outdoors',mood:'thinking',x:-0.6,cameraZ:25},
-  {id:'lapses',from:475,to:587,set:'town',mood:'sleepy',x:-0.6,cameraZ:24},
-  {id:'immune',from:587,to:638,set:'outdoors',mood:'neutral',x:-0.6,cameraZ:24},
-  {id:'stumble',from:638,to:758,set:'room',mood:'worried',x:-1.1,cameraZ:23},
-  {id:'routine',from:758,to:975,set:'room',mood:'thinking',x:0.2,cameraZ:23},
-  {id:'outro',from:975,to:1029,set:'room',mood:'sleepy',x:0,cameraZ:22},
+  {id:'hook',from:0,to:118,set:'room',mood:'sleepy',x:-0.4,cameraZ:24},
+  {id:'attention',from:118,to:282,set:'outdoors',mood:'worried',x:-0.7,cameraZ:23},
+  {id:'pressure',from:282,to:321,set:'room',mood:'thinking',x:-1,cameraZ:22},
+  {id:'adenosine',from:321,to:410,set:'town',mood:'thinking',x:-1,cameraZ:22},
+  {id:'clock',from:410,to:543,set:'outdoors',mood:'thinking',x:-0.6,cameraZ:25},
+  {id:'lapses',from:543,to:714,set:'town',mood:'sleepy',x:-0.6,cameraZ:24},
+  {id:'immune',from:714,to:794,set:'outdoors',mood:'neutral',x:-0.6,cameraZ:24},
+  {id:'stumble',from:794,to:923,set:'room',mood:'worried',x:-1.1,cameraZ:23},
+  {id:'routine',from:923,to:1142,set:'room',mood:'thinking',x:0.2,cameraZ:23},
+  {id:'outro',from:1142,to:1174,set:'room',mood:'sleepy',x:0,cameraZ:22},
 ];
 const wordTimings=wordsData as TimedWords & {durationSeconds:number};
 const CAMERA=(z:number,offset:number):StageProps['cameraKeys']=>[
@@ -64,7 +64,7 @@ function SceneLayer({scene,frame}:{scene:SceneId;frame:number}) {
   </>;
 }
 
-export const PILOT04_FRAMES=1029;
+export const PILOT04_FRAMES=1174;
 export function Pilot04Sleep() {
   const frame=useCurrentFrame();
   const scene=SCENES.find(s=>frame>=s.from&&frame<s.to)??SCENES[SCENES.length-1];
