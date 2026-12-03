@@ -72,7 +72,7 @@ function Hat({radius}: {radius: number}) {
   </group>;
 }
 
-export type Hero3DProps = {frame: number; x?: number; y?: number; mood?: SPose['mood']; pose?: SPose; strideDistance?: number; name?: string; rotationY?: number};
+export type Hero3DProps = {frame: number; x?: number; y?: number; scale?: number; mood?: SPose['mood']; pose?: SPose; strideDistance?: number; name?: string; rotationY?: number};
 function BakedContactAO() {
   const texture=useMemo(()=>{
     const canvas=document.createElement('canvas');canvas.width=128;canvas.height=128;const ctx=canvas.getContext('2d')!;
@@ -84,7 +84,7 @@ function BakedContactAO() {
   </mesh>;
 }
 /** Three-dimensional billboard stick hero. Rig joints are solved by the upstream Stickman Shorts Kit's pure frame math. */
-export function Hero3D({frame, x = 0, y = 0, mood = 'neutral', pose, strideDistance = 0, name = 'Milo', rotationY = 0}: Hero3DProps) {
+export function Hero3D({frame, x = 0, y = 0, scale = 1, mood = 'neutral', pose, strideDistance = 0, name = 'Milo', rotationY = 0}: Hero3DProps) {
   const resolvedPose: SPose = {...POSE.stand, ...pose, mood};
   const s = solveStick({x: 0, groundY: 0, h: H / SCALE, facing: 1, dist: strideDistance / SCALE, gait: strideDistance ? 1 : 0, pose: resolvedPose, frame, seed: 14});
   const headRadius = s.L.head * SCALE;
@@ -106,7 +106,7 @@ export function Hero3D({frame, x = 0, y = 0, mood = 'neutral', pose, strideDista
   const handR = limbW * 0.72;
   const handMaterial = useMemo(() => painterlyMaterial(SKIN, handPaintedTexture(38, '#fff5df')), []);
   const footMaterial = useMemo(() => painterlyMaterial('#473747', handPaintedTexture(39, '#fff5df')), []);
-  return <group position={[x, y, 0.15]} rotation={[0, rotationY, 0]} name={name}>
+  return <group position={[x, y, 0.15]} scale={scale} rotation={[0, rotationY, 0]} name={name}>
     <BakedContactAO />
     <Bone a={s.hip} b={s.legB.joint} width={limbW * 0.55} color="#397f9b" />
     <Bone a={s.legB.joint} b={s.legB.end} width={limbW * 0.55} color="#397f9b" />

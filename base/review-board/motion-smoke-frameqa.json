@@ -1,0 +1,28 @@
+{
+  "video": "review-board/motion-smoke-10s-540x960.mp4",
+  "decoded_frames": 300,
+  "fps_assumed": 30,
+  "duration_s": 10.0,
+  "black_frames": [],
+  "white_frames": [],
+  "frozen_runs_over_1_2s": [
+    {
+      "start_frame": 32,
+      "end_frame": 150,
+      "duration_s": 3.933
+    },
+    {
+      "start_frame": 210,
+      "end_frame": 249,
+      "duration_s": 1.3
+    },
+    {
+      "start_frame": 250,
+      "end_frame": 299,
+      "duration_s": 1.633
+    }
+  ],
+  "largest_mean_frame_delta": 0.0367,
+  "large_jumps_frame_indices": [],
+  "status": "review-required"
+}

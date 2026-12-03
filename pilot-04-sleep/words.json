@@ -1,0 +1,791 @@
+{
+  "fps": 30,
+  "durationSeconds": 34.27,
+  "wordCount": 110,
+  "targetWordsPerSecond": 3.7,
+  "measuredWordsPerSecond": 3.21,
+  "voice": {
+    "id": "voice-03",
+    "selectedInSession": true,
+    "file": "voice/voiceover.mp3",
+    "sourceFile": "voice/voiceover-source.mp3",
+    "processing": "pitch-preserving Rubber Band tempo 1.5× to fit 30–45s; source TTS file retained"
+  },
+  "alignment": {
+    "engine": "PocketSphinx forced alignment",
+    "transcript": "SCRIPT.md · Locked narration v2",
+    "review": "automatic estimate; sync still requires listening QA"
+  },
+  "words": [
+    {
+      "word": "One",
+      "start": 0.19,
+      "end": 0.43,
+      "startFrame": 6,
+      "endFrame": 13
+    },
+    {
+      "word": "sleepless",
+      "start": 0.43,
+      "end": 0.85,
+      "startFrame": 13,
+      "endFrame": 26
+    },
+    {
+      "word": "night",
+      "start": 0.85,
+      "end": 1.06,
+      "startFrame": 26,
+      "endFrame": 32
+    },
+    {
+      "word": "doesn't",
+      "start": 1.06,
+      "end": 1.31,
+      "startFrame": 32,
+      "endFrame": 39
+    },
+    {
+      "word": "switch",
+      "start": 1.31,
+      "end": 1.5,
+      "startFrame": 39,
+      "endFrame": 45
+    },
+    {
+      "word": "your",
+      "start": 1.5,
+      "end": 1.59,
+      "startFrame": 45,
+      "endFrame": 48
+    },
+    {
+      "word": "brain",
+      "start": 1.59,
+      "end": 1.79,
+      "startFrame": 48,
+      "endFrame": 54
+    },
+    {
+      "word": "off,",
+      "start": 1.79,
+      "end": 2.07,
+      "startFrame": 54,
+      "endFrame": 62
+    },
+    {
+      "word": "but",
+      "start": 2.07,
+      "end": 2.29,
+      "startFrame": 62,
+      "endFrame": 69
+    },
+    {
+      "word": "tomorrow",
+      "start": 2.29,
+      "end": 2.71,
+      "startFrame": 69,
+      "endFrame": 81
+    },
+    {
+      "word": "can",
+      "start": 2.71,
+      "end": 2.84,
+      "startFrame": 81,
+      "endFrame": 85
+    },
+    {
+      "word": "feel",
+      "start": 2.84,
+      "end": 3.23,
+      "startFrame": 85,
+      "endFrame": 97
+    },
+    {
+      "word": "glitchy.",
+      "start": 3.23,
+      "end": 3.53,
+      "startFrame": 97,
+      "endFrame": 106
+    },
+    {
+      "word": "Attention",
+      "start": 3.84,
+      "end": 4.23,
+      "startFrame": 115,
+      "endFrame": 127
+    },
+    {
+      "word": "slips:",
+      "start": 4.23,
+      "end": 4.67,
+      "startFrame": 127,
+      "endFrame": 140
+    },
+    {
+      "word": "you",
+      "start": 4.67,
+      "end": 4.8,
+      "startFrame": 140,
+      "endFrame": 144
+    },
+    {
+      "word": "miss",
+      "start": 4.8,
+      "end": 5.01,
+      "startFrame": 144,
+      "endFrame": 150
+    },
+    {
+      "word": "details,",
+      "start": 5.01,
+      "end": 5.61,
+      "startFrame": 150,
+      "endFrame": 168
+    },
+    {
+      "word": "react",
+      "start": 5.61,
+      "end": 5.92,
+      "startFrame": 168,
+      "endFrame": 178
+    },
+    {
+      "word": "slowly,",
+      "start": 5.92,
+      "end": 6.37,
+      "startFrame": 178,
+      "endFrame": 191
+    },
+    {
+      "word": "and",
+      "start": 6.37,
+      "end": 6.66,
+      "startFrame": 191,
+      "endFrame": 200
+    },
+    {
+      "word": "struggle",
+      "start": 6.66,
+      "end": 6.98,
+      "startFrame": 200,
+      "endFrame": 209
+    },
+    {
+      "word": "to",
+      "start": 6.98,
+      "end": 7.07,
+      "startFrame": 209,
+      "endFrame": 212
+    },
+    {
+      "word": "learn",
+      "start": 7.07,
+      "end": 7.4,
+      "startFrame": 212,
+      "endFrame": 222
+    },
+    {
+      "word": "or",
+      "start": 7.4,
+      "end": 7.46,
+      "startFrame": 222,
+      "endFrame": 224
+    },
+    {
+      "word": "remember.",
+      "start": 7.46,
+      "end": 7.9,
+      "startFrame": 224,
+      "endFrame": 237
+    },
+    {
+      "word": "While",
+      "start": 8.33,
+      "end": 8.51,
+      "startFrame": 250,
+      "endFrame": 255
+    },
+    {
+      "word": "awake,",
+      "start": 8.51,
+      "end": 8.92,
+      "startFrame": 255,
+      "endFrame": 268
+    },
+    {
+      "word": "sleep",
+      "start": 8.92,
+      "end": 9.21,
+      "startFrame": 268,
+      "endFrame": 276
+    },
+    {
+      "word": "pressure",
+      "start": 9.21,
+      "end": 9.46,
+      "startFrame": 276,
+      "endFrame": 284
+    },
+    {
+      "word": "builds.",
+      "start": 9.46,
+      "end": 9.89,
+      "startFrame": 284,
+      "endFrame": 297
+    },
+    {
+      "word": "Adenosine",
+      "start": 10.21,
+      "end": 10.66,
+      "startFrame": 306,
+      "endFrame": 320
+    },
+    {
+      "word": "is",
+      "start": 10.66,
+      "end": 10.81,
+      "startFrame": 320,
+      "endFrame": 324
+    },
+    {
+      "word": "one",
+      "start": 10.81,
+      "end": 11.04,
+      "startFrame": 324,
+      "endFrame": 331
+    },
+    {
+      "word": "part,",
+      "start": 11.04,
+      "end": 11.38,
+      "startFrame": 331,
+      "endFrame": 341
+    },
+    {
+      "word": "not",
+      "start": 11.38,
+      "end": 11.55,
+      "startFrame": 341,
+      "endFrame": 346
+    },
+    {
+      "word": "a",
+      "start": 11.55,
+      "end": 11.59,
+      "startFrame": 346,
+      "endFrame": 348
+    },
+    {
+      "word": "single",
+      "start": 11.59,
+      "end": 11.9,
+      "startFrame": 348,
+      "endFrame": 357
+    },
+    {
+      "word": "sleep",
+      "start": 11.9,
+      "end": 12.17,
+      "startFrame": 357,
+      "endFrame": 365
+    },
+    {
+      "word": "switch.",
+      "start": 12.17,
+      "end": 12.47,
+      "startFrame": 365,
+      "endFrame": 374
+    },
+    {
+      "word": "Your",
+      "start": 12.82,
+      "end": 12.94,
+      "startFrame": 385,
+      "endFrame": 388
+    },
+    {
+      "word": "body",
+      "start": 12.94,
+      "end": 13.19,
+      "startFrame": 388,
+      "endFrame": 396
+    },
+    {
+      "word": "clock",
+      "start": 13.19,
+      "end": 13.43,
+      "startFrame": 396,
+      "endFrame": 403
+    },
+    {
+      "word": "keeps",
+      "start": 13.43,
+      "end": 13.71,
+      "startFrame": 403,
+      "endFrame": 411
+    },
+    {
+      "word": "time,",
+      "start": 13.71,
+      "end": 14.05,
+      "startFrame": 411,
+      "endFrame": 422
+    },
+    {
+      "word": "shaping",
+      "start": 14.16,
+      "end": 14.45,
+      "startFrame": 425,
+      "endFrame": 434
+    },
+    {
+      "word": "alertness",
+      "start": 14.45,
+      "end": 14.9,
+      "startFrame": 434,
+      "endFrame": 447
+    },
+    {
+      "word": "across",
+      "start": 14.9,
+      "end": 15.11,
+      "startFrame": 447,
+      "endFrame": 453
+    },
+    {
+      "word": "the",
+      "start": 15.11,
+      "end": 15.18,
+      "startFrame": 453,
+      "endFrame": 455
+    },
+    {
+      "word": "day.",
+      "start": 15.18,
+      "end": 15.41,
+      "startFrame": 455,
+      "endFrame": 462
+    },
+    {
+      "word": "As",
+      "start": 15.83,
+      "end": 15.99,
+      "startFrame": 475,
+      "endFrame": 480
+    },
+    {
+      "word": "night",
+      "start": 15.99,
+      "end": 16.22,
+      "startFrame": 480,
+      "endFrame": 487
+    },
+    {
+      "word": "stretches,",
+      "start": 16.22,
+      "end": 16.7,
+      "startFrame": 487,
+      "endFrame": 501
+    },
+    {
+      "word": "lapses",
+      "start": 16.9,
+      "end": 17.29,
+      "startFrame": 507,
+      "endFrame": 519
+    },
+    {
+      "word": "can",
+      "start": 17.29,
+      "end": 17.38,
+      "startFrame": 519,
+      "endFrame": 521
+    },
+    {
+      "word": "become",
+      "start": 17.38,
+      "end": 17.63,
+      "startFrame": 521,
+      "endFrame": 529
+    },
+    {
+      "word": "dangerous,",
+      "start": 17.63,
+      "end": 18.19,
+      "startFrame": 529,
+      "endFrame": 546
+    },
+    {
+      "word": "especially",
+      "start": 18.19,
+      "end": 18.6,
+      "startFrame": 546,
+      "endFrame": 558
+    },
+    {
+      "word": "behind",
+      "start": 18.6,
+      "end": 18.79,
+      "startFrame": 558,
+      "endFrame": 564
+    },
+    {
+      "word": "the",
+      "start": 18.79,
+      "end": 18.85,
+      "startFrame": 564,
+      "endFrame": 566
+    },
+    {
+      "word": "wheel.",
+      "start": 18.85,
+      "end": 19.09,
+      "startFrame": 566,
+      "endFrame": 573
+    },
+    {
+      "word": "Sleep",
+      "start": 19.58,
+      "end": 19.85,
+      "startFrame": 587,
+      "endFrame": 596
+    },
+    {
+      "word": "supports",
+      "start": 19.85,
+      "end": 20.17,
+      "startFrame": 596,
+      "endFrame": 605
+    },
+    {
+      "word": "immune",
+      "start": 20.17,
+      "end": 20.46,
+      "startFrame": 605,
+      "endFrame": 614
+    },
+    {
+      "word": "function.",
+      "start": 20.46,
+      "end": 20.79,
+      "startFrame": 614,
+      "endFrame": 624
+    },
+    {
+      "word": "Milo",
+      "start": 21.27,
+      "end": 21.53,
+      "startFrame": 638,
+      "endFrame": 646
+    },
+    {
+      "word": "tries",
+      "start": 21.53,
+      "end": 21.73,
+      "startFrame": 646,
+      "endFrame": 652
+    },
+    {
+      "word": "to",
+      "start": 21.73,
+      "end": 21.8,
+      "startFrame": 652,
+      "endFrame": 654
+    },
+    {
+      "word": "read",
+      "start": 21.8,
+      "end": 21.92,
+      "startFrame": 654,
+      "endFrame": 658
+    },
+    {
+      "word": "a",
+      "start": 21.92,
+      "end": 21.97,
+      "startFrame": 658,
+      "endFrame": 659
+    },
+    {
+      "word": "message,",
+      "start": 21.97,
+      "end": 22.47,
+      "startFrame": 659,
+      "endFrame": 674
+    },
+    {
+      "word": "loses",
+      "start": 22.47,
+      "end": 22.74,
+      "startFrame": 674,
+      "endFrame": 682
+    },
+    {
+      "word": "his",
+      "start": 22.74,
+      "end": 22.87,
+      "startFrame": 682,
+      "endFrame": 686
+    },
+    {
+      "word": "place,",
+      "start": 22.87,
+      "end": 23.19,
+      "startFrame": 686,
+      "endFrame": 696
+    },
+    {
+      "word": "then",
+      "start": 23.19,
+      "end": 23.5,
+      "startFrame": 696,
+      "endFrame": 705
+    },
+    {
+      "word": "nearly",
+      "start": 23.5,
+      "end": 23.78,
+      "startFrame": 705,
+      "endFrame": 713
+    },
+    {
+      "word": "walks",
+      "start": 23.78,
+      "end": 24.02,
+      "startFrame": 713,
+      "endFrame": 721
+    },
+    {
+      "word": "into",
+      "start": 24.02,
+      "end": 24.15,
+      "startFrame": 721,
+      "endFrame": 724
+    },
+    {
+      "word": "a",
+      "start": 24.15,
+      "end": 24.18,
+      "startFrame": 724,
+      "endFrame": 725
+    },
+    {
+      "word": "laundry",
+      "start": 24.18,
+      "end": 24.49,
+      "startFrame": 725,
+      "endFrame": 735
+    },
+    {
+      "word": "basket.",
+      "start": 24.49,
+      "end": 24.8,
+      "startFrame": 735,
+      "endFrame": 744
+    },
+    {
+      "word": "There's",
+      "start": 25.25,
+      "end": 25.47,
+      "startFrame": 758,
+      "endFrame": 764
+    },
+    {
+      "word": "no",
+      "start": 25.47,
+      "end": 25.63,
+      "startFrame": 764,
+      "endFrame": 769
+    },
+    {
+      "word": "magic",
+      "start": 25.63,
+      "end": 26.03,
+      "startFrame": 769,
+      "endFrame": 781
+    },
+    {
+      "word": "reset:",
+      "start": 26.03,
+      "end": 26.69,
+      "startFrame": 781,
+      "endFrame": 801
+    },
+    {
+      "word": "give",
+      "start": 26.69,
+      "end": 26.85,
+      "startFrame": 801,
+      "endFrame": 806
+    },
+    {
+      "word": "yourself",
+      "start": 26.85,
+      "end": 27.13,
+      "startFrame": 806,
+      "endFrame": 814
+    },
+    {
+      "word": "a",
+      "start": 27.13,
+      "end": 27.2,
+      "startFrame": 814,
+      "endFrame": 816
+    },
+    {
+      "word": "chance",
+      "start": 27.2,
+      "end": 27.52,
+      "startFrame": 816,
+      "endFrame": 826
+    },
+    {
+      "word": "to",
+      "start": 27.52,
+      "end": 27.59,
+      "startFrame": 826,
+      "endFrame": 828
+    },
+    {
+      "word": "sleep,",
+      "start": 27.59,
+      "end": 27.84,
+      "startFrame": 828,
+      "endFrame": 835
+    },
+    {
+      "word": "and",
+      "start": 27.84,
+      "end": 28.13,
+      "startFrame": 835,
+      "endFrame": 844
+    },
+    {
+      "word": "don't",
+      "start": 28.13,
+      "end": 28.34,
+      "startFrame": 844,
+      "endFrame": 850
+    },
+    {
+      "word": "drive",
+      "start": 28.34,
+      "end": 28.54,
+      "startFrame": 850,
+      "endFrame": 856
+    },
+    {
+      "word": "drowsy.",
+      "start": 28.54,
+      "end": 28.89,
+      "startFrame": 856,
+      "endFrame": 867
+    },
+    {
+      "word": "One",
+      "start": 29.45,
+      "end": 29.64,
+      "startFrame": 884,
+      "endFrame": 889
+    },
+    {
+      "word": "rough",
+      "start": 29.64,
+      "end": 29.78,
+      "startFrame": 889,
+      "endFrame": 893
+    },
+    {
+      "word": "night",
+      "start": 29.78,
+      "end": 29.92,
+      "startFrame": 893,
+      "endFrame": 898
+    },
+    {
+      "word": "happens.",
+      "start": 29.92,
+      "end": 30.28,
+      "startFrame": 898,
+      "endFrame": 908
+    },
+    {
+      "word": "Repeated",
+      "start": 30.61,
+      "end": 30.98,
+      "startFrame": 918,
+      "endFrame": 929
+    },
+    {
+      "word": "sleep",
+      "start": 30.98,
+      "end": 31.19,
+      "startFrame": 929,
+      "endFrame": 936
+    },
+    {
+      "word": "loss",
+      "start": 31.19,
+      "end": 31.49,
+      "startFrame": 936,
+      "endFrame": 945
+    },
+    {
+      "word": "deserves",
+      "start": 31.49,
+      "end": 31.78,
+      "startFrame": 945,
+      "endFrame": 953
+    },
+    {
+      "word": "attention.",
+      "start": 31.78,
+      "end": 32.14,
+      "startFrame": 953,
+      "endFrame": 964
+    },
+    {
+      "word": "Tonight,",
+      "start": 32.5,
+      "end": 33.03,
+      "startFrame": 975,
+      "endFrame": 991
+    },
+    {
+      "word": "let",
+      "start": 33.03,
+      "end": 33.22,
+      "startFrame": 991,
+      "endFrame": 997
+    },
+    {
+      "word": "your",
+      "start": 33.22,
+      "end": 33.32,
+      "startFrame": 997,
+      "endFrame": 1000
+    },
+    {
+      "word": "brain",
+      "start": 33.32,
+      "end": 33.57,
+      "startFrame": 1000,
+      "endFrame": 1007
+    },
+    {
+      "word": "clock",
+      "start": 33.57,
+      "end": 33.83,
+      "startFrame": 1007,
+      "endFrame": 1015
+    },
+    {
+      "word": "out.",
+      "start": 33.83,
+      "end": 34.21,
+      "startFrame": 1015,
+      "endFrame": 1026
+    }
+  ]
+}

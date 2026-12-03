@@ -29,7 +29,8 @@ npm run compositions
 npm run still              # PainterlySmoke, 1080x1920, frame 0
 # Fast per-shot inspection (frames chosen from each bridge shot, 270x480 output):
 node tools/render-stills.mjs BridgeSkillExample 60,206,363,489,588,733,905,1060,1173,1257,1357,1515,1677,1799,1944 out/bridge-stills 0.25
-npm run smoke:skill        # bounded 10-second / 300-frame / 540x960 motion smoke
+npm run smoke:skill        # MotionSmoke, bounded 10-second / 300-frame / 540x960
+npm run pilot4:stills      # Pilot 4 storyboard stills at quarter scale
 ```
 
 The Remotion wrapper unpacks the Chromium package's AL2023 libraries and configures SwiftShader. `remotion.config.ts` pins the context-creating GL backend to `swangle`; plain `angle` failed to create a WebGL context in this sandbox.
@@ -52,5 +53,9 @@ The Remotion wrapper unpacks the Chromium package's AL2023 libraries and configu
 ## Determinism and review
 
 All authored scene changes are derived from the Remotion frame or static inputs; the project has no `useFrame` or `requestAnimationFrame` animation code. Each 3D shot is mounted in a `<Sequence layout="none">` inside `<ThreeCanvas>`. Render every storyboard still before draft; save contact sheets and automated evidence under ignored `out/` and `qa/` paths. Automated checks cannot confirm scientific accuracy, subjective sound balance, or mobile app playback; human review remains required.
+
+## Render evidence and limits
+
+The 15-shot BridgeSkillExample quarter-scale still review is recorded in `review-board/BRIDGE-SMOKE-CRITIC.md`. The 10-second MotionSmoke encoded successfully once, but whole-frame QA found extended near-static spans; a numeric camera/motion fix was attempted and its rerender stopped after a Chromium `target-closed` crash. The current honest status is **review-required**, not pass; see `review-board/MOTION-SMOKE.md` and its frame-QA JSON. The Pilot 4 storyboard stills passed a still-only critic round; no complete Pilot 4 draft or final render is available. A Lambda package is in npm, but this sandbox has no AWS CLI/configuration/credentials; see `RENDER-ROUTE.md` before choosing a final route.
 
 Official Remotion agent guardrails are linked in `skills/REMOTION-GUARDRAILS.md`. Provenance and MIT licence attribution are in `SOURCES.md`.

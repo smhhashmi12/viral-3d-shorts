@@ -24,23 +24,24 @@ function CameraRig({set, keys = []}: {set: SetName; keys?: CameraKey[]}) {
   return null;
 }
 
-export type StageProps = {set: SetName; hero?: Omit<Hero3DProps, 'frame'>; cameraKeys?: CameraKey[]; post?: boolean};
-function Stage3D({set, hero, cameraKeys, post = true}: StageProps) {
+export type StageProps = {set: SetName; hero?: Omit<Hero3DProps, 'frame'>; cameraKeys?: CameraKey[]; post?: boolean; children?: React.ReactNode};
+function Stage3D({set, hero, cameraKeys, post = true, children}: StageProps) {
   const frame = useCurrentFrame();
   return <>
     <CameraRig set={set} keys={cameraKeys} />
     <PaintedLighting />
     <RedressableSet set={set} />
     {hero && <Hero3D {...hero} frame={frame} />}
+    {children}
     {post && <PainterlyPost />}
   </>;
 }
 
-export function PaintedStage({set, hero, cameraKeys, post = true}: StageProps) {
+export function PaintedStage({set, hero, cameraKeys, post = true, children}: StageProps) {
   return <AbsoluteFill style={{background:'#ead2ae'}}>
     <ThreeCanvas width={1080} height={1920} dpr={1} shadows camera={{position:[0,7.2,28],fov:36,near:0.1,far:90}} gl={{antialias:false,stencil:false,powerPreference:'high-performance',toneMapping:THREE.ACESFilmicToneMapping}}>
       <Sequence from={0} layout="none">
-        <Stage3D set={set} hero={hero} cameraKeys={cameraKeys} post={post} />
+        <Stage3D set={set} hero={hero} cameraKeys={cameraKeys} post={post}>{children}</Stage3D>
       </Sequence>
     </ThreeCanvas>
   </AbsoluteFill>;
