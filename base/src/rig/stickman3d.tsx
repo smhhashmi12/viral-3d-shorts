@@ -1,6 +1,7 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {POSE, solveStick, type SPose} from '../stickkit/stick';
+import {blink} from '../core/motion';
 import {handPaintedTexture, inflateAlongNormals, outlineMaterial, painterlyMaterial} from '../engine/shaders';
 
 type Pt = {x: number; y: number};
@@ -45,14 +46,15 @@ function Bone({a, b, width, color, z = 0.08}: {a: Pt; b: Pt; width: number; colo
   </group>;
 }
 
-function Face({radius, mood, mouthOpen = 0}: {radius: number; mood: string; mouthOpen?: number}) {
+function Face({radius, mood, mouthOpen = 0, frame}: {radius: number; mood: string; mouthOpen?: number; frame:number}) {
   const eyeMat = useMemo(() => new THREE.MeshBasicMaterial({color: '#211822'}), []);
   const skinZ = radius * 1.045;
   const eyes: [number, number][] = [[-radius * 0.28, radius * 0.08], [radius * 0.28, radius * 0.08]];
   const browRaise = mood === 'shocked' ? radius * 0.17 : mood === 'worried' ? radius * 0.08 : 0;
+  const lid=blink(frame,14,84);
   return <group>
     {eyes.map(([x, y], i) => <group key={i} position={[x, y, skinZ + 0.006]}>
-      <mesh material={eyeMat} scale={[radius * 0.105, radius * (mood === 'sleepy' ? 0.035 : 0.14), 0.018]}><sphereGeometry args={[1, 12, 10]} /></mesh>
+      <mesh material={eyeMat} scale={[radius * 0.105, radius * (mood === 'sleepy' ? 0.035 : 0.14) * (1-lid*0.92), 0.018]}><sphereGeometry args={[1, 12, 10]} /></mesh>
       <mesh position={[0, radius * 0.24 + browRaise, 0]} rotation={[0, 0, i === 0 ? -0.12 : 0.12]}>
         <capsuleGeometry args={[radius * 0.025, radius * 0.13, 3, 6]} /><primitive object={eyeMat} attach="material" />
       </mesh>
@@ -127,7 +129,7 @@ export function Hero3D({frame, x = 0, y = 0, scale = 1, mood = 'neutral', pose, 
     </mesh>)}
     <OutlinedMesh geometry={headGeometry} material={headMaterial} position={headPosition} scale={[headRadius, headRadius, headRadius * 0.34]} />
     <group position={headPosition} scale={[headRadius, headRadius, headRadius * 0.34]}>
-      <Face radius={1} mood={mood} mouthOpen={resolvedPose.talk ?? 0} />
+      <Face radius={1} mood={mood} mouthOpen={resolvedPose.talk ?? 0} frame={frame} />
       <Hat radius={1} />
       {/* signature warm-brown curl remains visible under the cap */}
       <mesh position={[-0.56, 0.72, 0.95]} scale={[0.15, 0.10, 0.09]}>

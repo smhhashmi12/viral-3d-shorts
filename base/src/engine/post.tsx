@@ -28,7 +28,7 @@ class OilPaintEffect extends Effect {
   constructor() {
     super('SubtleKuwaharaOilPaint', oilFragment, {
       blendFunction: BlendFunction.NORMAL,
-      uniforms: new Map([['oilStrength', new Uniform(0.16)]]),
+      uniforms: new Map([['oilStrength', new Uniform(0.32)]]),
     });
   }
 }

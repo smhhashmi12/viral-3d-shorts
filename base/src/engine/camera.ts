@@ -14,16 +14,18 @@ export function cameraAt(frame: number, keys: CameraKey[], fallback: CameraPose)
     if (frame <= keys[i].frame) { left = keys[i - 1]; right = keys[i]; break; }
   }
   const span = Math.max(1, right.frame - left.frame);
-  const t = easeOut((frame - left.frame) / Math.min(10, span));
+  // Traverse each keyed segment for its full duration; the old 10-frame ease
+  // snapped immediately to each target and left long scenes effectively frozen.
+  const q = clamp((frame - left.frame) / span, 0, 1);
+  const t = easeOut(q);
   const basePos = lerp3(left.position, right.position, t);
   const baseTarget = lerp3(left.target, right.target, t);
-  const q = clamp((frame - left.frame) / span, 0, 1);
-  // Measured, restrained settle creep: <= 0.16 world units over a long hold.
-  const creep = easeOut(q) * 0.16;
+  // A small continuous forward drift adds a second-scale push through every hold.
+  const creep = q * 0.08;
   const position: V3 = [basePos[0], basePos[1], basePos[2] - creep];
   // Guardrails keep the camera outside all room/town solids; no near-plane clipping.
   const safePosition: V3 = [clamp(position[0], -11, 11), clamp(position[1], 2.5, 17), clamp(position[2], 18, 52)];
-  const fov = clamp(left.fov ?? right.fov ?? fallback.fov, 25, 58);
+  const fov = clamp((left.fov ?? fallback.fov) + ((right.fov ?? fallback.fov) - (left.fov ?? fallback.fov)) * t, 25, 58);
   return {position: safePosition, target: [clamp(baseTarget[0], -8, 8), clamp(baseTarget[1], 1.5, 13), baseTarget[2]], fov};
 }
 

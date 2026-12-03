@@ -24,8 +24,12 @@ export function BrainBuddy({x=0,y=4,z=-2,scale=1,mood='neutral',rotationY=0}:Bra
     <BrainLobe position={[0,0.46,-0.04]} scale={[0.56,0.48,0.43]} seed={302}/>
     <mesh position={[0,-1.0,-0.08]} rotation={[0.1,0,0]} material={groove} castShadow><capsuleGeometry args={[0.20,0.58,4,10]}/></mesh>
     {/* Simplified painted sulci; fixed geometry, not a texture copied from a medical illustration. */}
-    {[-0.72,-0.3,0.32,0.72].map((px,i)=><mesh key={i} position={[px,0.18,0.47]} rotation={[0,0,(i-1.5)*0.12]} material={groove}>
-      <capsuleGeometry args={[0.025,0.34,2,6]}/>
+    {[
+      {x:-0.92,y:0.02,r:-0.42},{x:-0.70,y:0.25,r:-0.28},{x:-0.43,y:0.43,r:-0.18},
+      {x:-0.16,y:0.28,r:0.22},{x:0.12,y:0.44,r:-0.2},{x:0.39,y:0.28,r:0.18},
+      {x:0.66,y:0.40,r:0.30},{x:0.91,y:0.12,r:0.42},
+    ].map((fold,i)=><mesh key={i} position={[fold.x,fold.y,0.47]} rotation={[0,0,fold.r]} material={groove}>
+      <capsuleGeometry args={[0.028,0.32,2,6]}/>
     </mesh>)}
     {[-0.30,0.30].map((eye,i)=><mesh key={i} position={[eye,-0.15,0.51]} material={dark} scale={[0.075,mood==='sleepy'?0.018:0.11,0.025]}><sphereGeometry args={[1,10,8]}/></mesh>)}
     <mesh position={[0,-0.55,0.53]} material={dark} scale={mouthScale}><sphereGeometry args={[1,10,8]}/></mesh>

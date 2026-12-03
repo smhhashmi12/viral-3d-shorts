@@ -41,11 +41,11 @@ export function handPaintedTexture(seed = 17, color = '#d5b98b', size = 256): TH
   const rnd = seeded(seed);
   for (let i = 0; i < size * size * 0.12; i++) {
     const x = Math.floor(rnd() * size), y = Math.floor(rnd() * size);
-    const alpha = 0.025 + rnd() * 0.075;
+    const alpha = 0.06 + rnd() * 0.12;
     ctx.fillStyle = rnd() > 0.48 ? `rgba(255,244,217,${alpha})` : `rgba(75,48,58,${alpha})`;
     ctx.fillRect(x, y, 1 + Math.floor(rnd() * 3), 1);
   }
-  for (let i = 0; i < 140; i++) {
+  for (let i = 0; i < 260; i++) {
     const x = rnd() * size, y = rnd() * size;
     ctx.strokeStyle = `rgba(72,48,55,${0.025 + rnd() * 0.035})`;
     ctx.lineWidth = 1;
@@ -77,7 +77,12 @@ export function painterlyMaterial(color: THREE.ColorRepresentation, texture?: TH
     shader.fragmentShader = shader.fragmentShader.replace(
       '#include <opaque_fragment>',
       `
-      // Stable, world-anchored perturbation gives the toon terminator a faint hand-ink wobble.
+      // Rebuild direct-light output with a cool plum tint in genuinely dark toon/shadow regions.
+      float directLuma = dot(reflectedLight.directDiffuse, vec3(0.2126, 0.7152, 0.0722));
+      float shadowTintAmount = 1.0 - smoothstep(0.025, 0.30, directLuma);
+      vec3 tintedDirect = reflectedLight.directDiffuse * mix(vec3(1.0), vec3(0.60, 0.55, 0.75), shadowTintAmount * 0.58);
+      outgoingLight = tintedDirect + reflectedLight.indirectDiffuse + totalEmissiveRadiance;
+      // Stable, screen-space grain gives the toon edge a restrained hand-ink wobble.
       float inkNoise = fract(sin(dot(floor(gl_FragCoord.xy * 0.22), vec2(12.9898, 78.233))) * 43758.5453);
       float edgeJitter = (inkNoise - 0.5) * 0.012;
       float rim = pow(1.0 - clamp(dot(normalize(normal), normalize(vViewPosition)), 0.0, 1.0), 2.0);

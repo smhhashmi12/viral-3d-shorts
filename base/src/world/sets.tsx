@@ -16,7 +16,7 @@ function InkSolid({geometry, color, seed, position, scale = [1, 1, 1], textureCo
     const clone = geometry.clone();
     const pos = clone.getAttribute('position'); const nor = clone.getAttribute('normal');
     const p = new THREE.Vector3(), n = new THREE.Vector3();
-    const inflate = Math.max(0.002, Math.min(0.04, clone.boundingSphere?.radius ? clone.boundingSphere.radius * 0.006 : 0.01));
+    const inflate = Math.max(0.002, Math.min(0.08, clone.boundingSphere?.radius ? clone.boundingSphere.radius * 0.012 : 0.01));
     for (let i = 0; i < pos.count; i++) { p.fromBufferAttribute(pos, i); n.fromBufferAttribute(nor, i).normalize(); p.addScaledVector(n, inflate); pos.setXYZ(i, p.x, p.y, p.z); }
     pos.needsUpdate = true; clone.computeBoundingSphere(); return clone;
   }, [geometry]);
@@ -62,17 +62,37 @@ function RoomSet() {
     <Ground color="#c3aa83" />
     <Box size={[36,20,0.5]} color="#e4c69a" seed={12} position={[0,10,-7]} />
     <Box size={[36,0.5,20]} color="#9d7358" seed={13} position={[0,0,-1]} />
-    <Box size={[1.2,9,0.3]} color="#8b5547" seed={15} position={[-10,8,-6.4]} />
-    <Box size={[5.4,4.4,0.28]} color="#8ec5cf" seed={17} position={[-10,9.4,-6.1]} />
-    <Box size={[0.28,4.6,0.4]} color="#986549" seed={18} position={[-10,9.5,-5.85]} />
-    <Box size={[5.6,0.28,0.4]} color="#986549" seed={19} position={[-10,9.5,-5.85]} />
+    <Box size={[1.0,9,0.3]} color="#8b5547" seed={15} position={[-3.15,8,-6.4]} />
+    <Box size={[4.0,4.2,0.28]} color="#8ec5cf" seed={17} position={[-3.15,9.4,-6.1]} />
+    <Box size={[0.28,4.6,0.4]} color="#986549" seed={18} position={[-3.15,9.5,-5.85]} />
+    <Box size={[4.2,0.28,0.4]} color="#986549" seed={19} position={[-3.15,9.5,-5.85]} />
     <Box size={[6.4,0.7,3.4]} color="#8b5547" seed={21} position={[0,0.55,-3.9]} />
     <Box size={[6.0,0.7,3.0]} color="#eee2c5" seed={22} position={[0,1.05,-3.6]} />
     <Box size={[6.6,2.4,0.45]} color="#8b5547" seed={23} position={[0,1.9,-5.45]} />
-    <Box size={[1.0,2.2,1.0]} color="#b4754c" seed={24} position={[5.2,1.1,-2.8]} />
-    <Round radius={0.42} color="#f4b45e" seed={26} position={[5.2,2.5,-2.8]} scale={[0.75,1,0.75]} />
-    <mesh position={[5.2,2.5,-2.8]}><sphereGeometry args={[0.33,12,10]} /><meshStandardMaterial color="#ffd483" emissive="#ff9e42" emissiveIntensity={1.2} roughness={0.7} /></mesh>
-    <Box size={[0.7,0.16,0.7]} color="#84533f" seed={27} position={[5.2,3.25,-2.8]} />
+    <Box size={[1.0,2.2,1.0]} color="#b4754c" seed={24} position={[3.35,1.1,-2.8]} />
+    <Round radius={0.42} color="#f4b45e" seed={26} position={[3.35,2.5,-2.8]} scale={[0.75,1,0.75]} />
+    <mesh position={[3.35,2.5,-2.8]}><sphereGeometry args={[0.33,12,10]} /><meshStandardMaterial color="#ffd483" emissive="#ff9e42" emissiveIntensity={1.2} roughness={0.7} /></mesh>
+    <Box size={[0.7,0.16,0.7]} color="#84533f" seed={27} position={[3.35,3.25,-2.8]} />
+    {/* Readable bedroom dressing kept close to the camera-safe center; every prop uses InkSolid. */}
+    <Box size={[2.2,2.8,0.18]} color="#ba765d" seed={28} position={[3.65,8.6,-6.25]} />
+    <Box size={[1.75,2.35,0.12]} color="#f0d8ad" seed={29} position={[3.65,8.6,-6.08]} />
+    <Box size={[1.18,0.13,0.06]} color="#7a98a0" seed={42} position={[3.65,9.15,-5.98]} />
+    <Box size={[0.14,0.95,0.06]} color="#d18b64" seed={43} position={[3.18,8.55,-5.98]} />
+    <Box size={[0.14,0.72,0.06]} color="#75906a" seed={44} position={[4.06,8.43,-5.98]} />
+    <Round radius={0.65} color="#382630" seed={45} position={[1.05,8.6,-6.1]} />
+    <Round radius={0.54} color="#f4dfb6" seed={46} position={[1.05,8.6,-5.98]} />
+    <Box size={[0.06,0.34,0.05]} color="#382630" seed={47} position={[1.05,8.71,-5.84]} />
+    <Box size={[0.26,0.06,0.05]} color="#382630" seed={48} position={[1.15,8.6,-5.84]} />
+    <Round radius={0.06} color="#e08b5e" seed={49} position={[1.05,8.6,-5.80]} />
+    <Box size={[1.2,1.35,1.15]} color="#997052" seed={30} position={[3.45,0.72,-1.8]} />
+    <Box size={[1.35,0.18,1.25]} color="#815642" seed={31} position={[3.45,1.42,-1.8]} />
+    <Box size={[0.72,0.13,0.54]} color="#e9d6af" seed={32} position={[2.95,1.58,-1.7]} />
+    <Box size={[0.78,0.10,0.56]} color="#9f5e4d" seed={36} position={[2.95,1.7,-1.7]} />
+    <Box size={[0.34,0.08,0.62]} color="#312b3b" seed={37} position={[3.8,1.58,-1.7]} />
+    <Box size={[6.8,0.10,4.4]} color="#bb7d63" seed={38} position={[0,0.04,0.9]} />
+    <Box size={[0.9,0.08,0.7]} color="#77906b" seed={39} position={[-3.55,0.06,-1.3]} />
+    <Round radius={0.5} color="#5f8a65" seed={40} position={[-3.55,0.72,-1.3]} scale={[0.72,1.1,0.72]} />
+    <Box size={[0.18,1.9,0.18]} color="#7c503d" seed={41} position={[-3.65,1.5,-1.2]} />
     <SoftContact x={0} z={-3.0} width={4.8} />
   </group>;
 }
@@ -86,17 +106,36 @@ function Tree({x, z, height = 7, seed = 40}: {x: number; z: number; height?: num
   </group>;
 }
 
+function SkyBackdrop() {
+  const texture=useMemo(()=>{
+    const canvas=document.createElement('canvas');canvas.width=16;canvas.height=256;
+    const ctx=canvas.getContext('2d')!;const g=ctx.createLinearGradient(0,0,0,256);
+    g.addColorStop(0,'#7895bb');g.addColorStop(0.42,'#a8b7bb');g.addColorStop(0.76,'#e8bd8e');g.addColorStop(1,'#f4d7a8');
+    ctx.fillStyle=g;ctx.fillRect(0,0,16,256);
+    const map=new THREE.CanvasTexture(canvas);map.colorSpace=THREE.SRGBColorSpace;return map;
+  },[]);
+  return <mesh position={[0,14,-30]} renderOrder={-2}>
+    <planeGeometry args={[110,58]} /><meshBasicMaterial map={texture} side={THREE.DoubleSide} depthWrite={false} toneMapped={false} />
+  </mesh>;
+}
+
 function OutdoorsSet() {
   return <group>
+    <SkyBackdrop />
     <Ground color="#75915c" />
     <Box size={[42,0.25,18]} color="#bd9a6c" seed={33} position={[0,0.02,-1]} />
     <Round radius={5.6} color="#83a36a" seed={34} position={[-13,1.2,-5]} scale={[1.45,0.7,1]} />
     <Round radius={6.4} color="#718e60" seed={35} position={[14,1.4,-7]} scale={[1.7,0.7,1]} />
-    <Tree x={-7.5} z={-3.4} height={8.6} seed={51} />
-    <Tree x={8} z={-5} height={9.5} seed={61} />
-    <Tree x={12} z={2} height={6.2} seed={71} />
-    <Box size={[0.28,4.2,0.28]} color="#6a5963" seed={82} position={[3,2.1,-1]} />
-    <Round radius={0.55} color="#f2bd59" seed={83} position={[3,4.35,-1]} scale={[0.5,1.1,0.5]} />
+    <Tree x={-2.8} z={-3.4} height={6.5} seed={51} />
+    <Tree x={2.9} z={-5} height={6.5} seed={61} />
+    <Tree x={4.2} z={2} height={4.8} seed={71} />
+    <Round radius={2.0} color="#e8bd63" seed={80} position={[-4.4,12,-22]} scale={[1,1,0.2]} />
+    <Round radius={0.85} color="#fff0d0" seed={81} position={[-2.4,12.9,-23]} scale={[1.4,0.45,0.35]} />
+    <Round radius={0.76} color="#fff0d0" seed={84} position={[-1.3,12.85,-23]} scale={[1.2,0.55,0.35]} />
+    <Round radius={0.88} color="#fff0d0" seed={85} position={[3.3,11.8,-24]} scale={[1.5,0.48,0.35]} />
+    <Round radius={0.72} color="#fff0d0" seed={86} position={[4.4,11.85,-24]} scale={[1.1,0.55,0.35]} />
+    <Box size={[0.28,4.2,0.28]} color="#6a5963" seed={82} position={[1.25,2.1,-1]} />
+    <Round radius={0.55} color="#f2bd59" seed={83} position={[1.25,4.35,-1]} scale={[0.5,1.1,0.5]} />
   </group>;
 }
 
